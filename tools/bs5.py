@@ -6,7 +6,7 @@ lowercase word, '.', '@' or '#', or are labels ('ep01_start:'). The voice for a 
 import re, sys
 from pathlib import Path
 
-COMMAND = re.compile(r"[.@#]|[a-z_][A-Za-z_0-9]*(?:[\s\[(=:]|$)|[A-Za-z][A-Za-z0-9_]*:(?://.*)?$")  # commands and labels (EP01_SEL1: //comment)
+COMMAND = re.compile(r"[.@#]|[a-z_][A-Za-z_0-9]*(?:[\s\[(=:]|$)|[A-Za-z][A-Za-z0-9_]*:\s*(?://.*)?$")  # commands and labels (EP01_SEL1: //comment)
 SPEAKER = re.compile(r'【(.*?)】：(.*)')
 CHOICE = re.compile(r'(\d+):"((?:[^"\\]|\\.)*)"')
 

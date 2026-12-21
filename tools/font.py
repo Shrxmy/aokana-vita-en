@@ -21,12 +21,12 @@ GAP, BANG = '`', '|'
 FITS = [(1, 943), (1, 934), (2, 996), (1, 926), (2, 987), (0, 884)]  # (tracking, widest row seen to fit)
 FULL = 25  # anything outside ASCII is a full-width glyph
 ROWS = 3
-DATA = Path(__file__).resolve().parents[3] / 'Work' / 'Aokana' / 'vita'  # rodata.map/.rom copied from the game
+DATA = Path(__file__).resolve().parents[3] / 'Work' / 'Aokana' / 'vita'  # rodata.map/.rom from the game; inject.py points this at its input
 
 
 def bfnt(pack):
     """Offset of glyph 0x20's record in a font PACK."""
-    t = pack.index(b'BFNT', 0x800)
+    t = pack.index(b'BFNT', 0x840 + struct.unpack_from('<I', pack, 0x810)[0])  # past the GXT texture
     assert struct.unpack_from('<I', pack, t + 4)[0] > 95
     return t + 0x26
 
@@ -44,11 +44,15 @@ def gap_text(s):
     return s.replace(' ', GAP).replace('!', BANG)
 
 
+def advances():
+    return _advances(Path(DATA))
+
+
 @lru_cache(None)
-def advances(folder=DATA):
-    rom = open(Path(folder) / 'rodata.rom', 'rb')
-    blk = next(b for d, k, h, b, info in dcfs.index(Path(folder) / 'rodata.map') if d == 'font' and k == FONT)
-    pack = patch(dcfs.read(rom, blk)[0]); t = bfnt(pack)
+def _advances(folder):
+    blk = next(b for d, k, h, b, info in dcfs.index(folder / 'rodata.map') if d == 'font' and k == FONT)
+    with open(folder / 'rodata.rom', 'rb') as rom: pack = patch(dcfs.read(rom, blk)[0])
+    t = bfnt(pack)
     return {chr(0x20 + i): pack[t + 10 * i + 8] for i in range(95)}
 
 

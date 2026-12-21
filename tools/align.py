@@ -67,8 +67,10 @@ def cues(jp, en, n, names):
     return sc + sum(0.5 for c in '!?' if end.endswith((c, chr(ord(c) + 0xFEE0))) and en.endswith(c))
 
 
-def dp(vm, lines, S, names, free_ends):
-    """Best monotone pairing of Vita lines with Switch lines; unpaired Vita lines get None."""
+def dp(vm, lines, S, names, free=None):
+    """Best monotone pairing of Vita lines with Switch lines; unpaired Vita lines get None.
+    free = 'start' or 'end': the open side of a gap with no anchor there, where skipping
+    Switch lines costs nothing."""
     n, m, skip_v, skip_s = len(lines), len(S), -1.5, -1.0
     best = [[0.0] * (m + 1) for _ in range(n + 1)]; back = [[None] * (m + 1) for _ in range(n + 1)]
     for a in range(n + 1):
@@ -77,7 +79,7 @@ def dp(vm, lines, S, names, free_ends):
             opts = []
             if a and b: opts.append((best[a - 1][b - 1] + score(vm, lines[a - 1], S[b - 1][1], names), 'pair'))
             if a: opts.append((best[a - 1][b] + skip_v, 'v'))
-            if b: opts.append((best[a][b - 1] + (0 if free_ends and a in (0, n) else skip_s), 's'))
+            if b: opts.append((best[a][b - 1] + (0 if (free, a) in (('start', 0), ('end', n)) else skip_s), 's'))
             best[a][b], back[a][b] = max(opts)
     out, a, b = [None] * n, n, m
     while a or b:
@@ -92,7 +94,8 @@ def align(sw, vm, where, names):
     """Returns [(vita line, (file, index) or None, why)] for one Vita file. Voiced lines anchor
     on their voice id; the lines between two anchors pair 1:1 when both sides have the same
     count, otherwise through dp(). Lines before the first or after the last anchor use dp()
-    against the rest of that Switch file."""
+    against the rest of that Switch file; between anchors in two Switch files, against the end
+    of one and the start of the other."""
     lines = list(dcvm.lines(vm))
     anchors = []
     for k, (at, i, voice, name) in enumerate(lines):
@@ -104,12 +107,14 @@ def align(sw, vm, where, names):
     for (a, pa), (b, pb) in zip(bounds, bounds[1:]):
         gap = list(range(a + 1, b))
         if not gap: continue
+        after = [(pa[0], j) for j in range(pa[1] + 1, len(sw[pa[0]]))] if pa else []
+        before = [(pb[0], j) for j in range(pb[1])] if pb else []
         if pa and pb and pa[0] == pb[0] and pb[1] > pa[1]:
-            S, free = [(pa[0], j) for j in range(pa[1] + 1, pb[1])], False
-        elif pa:
-            S, free = [(pa[0], j) for j in range(pa[1] + 1, len(sw[pa[0]]))], True
-        elif pb:
-            S, free = [(pb[0], j) for j in range(0, pb[1])], True
+            S, free = [(pa[0], j) for j in range(pa[1] + 1, pb[1])], None
+        elif pa and pb and pa[0] != pb[0]:  # the Vita file runs on into the next Switch file
+            S, free = after + before, None
+        elif pa or pb:
+            S, free = (after, 'end') if pa else (before, 'start')
         else:
             continue
         if len(S) == len(gap) and not free:
