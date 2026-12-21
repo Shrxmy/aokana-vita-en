@@ -1,0 +1,14 @@
+# Game data never goes in this repo.
+*.dat
+*.bs5
+*.nsp
+*.nca
+*.pkg
+*.vpk
+*.mp4
+*.keys
+__pycache__/
+.moogle-reviews/
+*.xdelta
+*.zip
+PROGRESS.md
