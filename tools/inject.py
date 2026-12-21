@@ -30,7 +30,7 @@ def build_line(en, talk):
     if talk and len(en) > 1 and en[0] == en[-1] == '"': en = en[1:-1]  # a quoted thought: the tag adds the quotes
     ind = font.width('“') if talk else 0
     rows = [r for part in ascii_text(en).split('\\n') for r in font.wrap(part.strip(), indent=ind)]  # \n: a forced break
-    text = '\n'.join(rows)
+    text = font.gap_text('\n'.join(rows))
     return (QUOTE + text + '”' if talk else text), len(rows)
 
 
@@ -112,6 +112,10 @@ def main(en_dir, mapf, romf, out):
         changed[k] = vm.build()
     m, r = dcfs.repack(mapf, romf, changed)
     (out / 'script.map').write_bytes(m); (out / 'script.rom').write_bytes(r)
+    rmap, rrom = Path(mapf).with_name('rodata.map'), Path(romf).with_name('rodata.rom')
+    fonts = {k: font.patch(dcfs.read(open(rrom, 'rb'), b)[0]) for d, k, h, b, _ in dcfs.index(rmap) if d == 'font' and k in font.TWINS}
+    m, r = dcfs.repack(rmap, rrom, fonts)
+    (out / 'rodata.map').write_bytes(m); (out / 'rodata.rom').write_bytes(r)
     with open(out / 'todo.tsv', 'w', encoding='utf-8') as f:
         f.write('file\tindex\twhy\tjapanese\tenglish\n')
         for row in todo: f.write('\t'.join(str(x).replace('\n', '\\n') for x in row) + '\n')
