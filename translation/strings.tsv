@@ -1,0 +1,69 @@
+# Exact Vita string -> English, for text that isn't a dialogue line: minor speakers, captions,
+# choice prompts. Compound names (A・B) are built from the name table, so only list the parts.
+japanese	english
+一同	Everyone
+全員	Everyone
+審判	Referee
+京香	Kyouka
+睦月	Mutsuki
+母親	Mom
+アヴァロン社社員	Avalon Employee
+深雪	Miyuki
+高藤女子部員Ａ	Takafuji Member A
+高藤女子部員Ｂ	Takafuji Member B
+高藤女子部員Ｃ	Takafuji Member C
+高藤女子部員Ｄ	Takafuji Member D
+高藤女子部員Ｅ	Takafuji Member E
+高藤女子部員Ｆ	Takafuji Member F
+女子生徒Ａ	Student A
+女子生徒Ｂ	Student B
+男子生徒Ａ	Boy Student A
+男子生徒Ｂ	Boy Student B
+先生	Teacher
+射的屋のおじさん	Shooting Gallery Guy
+男の子Ａ	Boy A
+男の子Ｂ	Boy B
+男の子Ｃ	Boy C
+テリー	Terry
+アナウンス	Announcer
+校内放送	PA System
+高藤の女子生徒	Takafuji Student
+高藤の部員たち	Takafuji Members
+男性教師Ａ	Male Teacher
+女性店員	Shop Clerk
+パイロット	Pilot
+男子	Boys
+観客Ａ	Spectator A
+観客Ｂ	Spectator B
+観客Ｃ	Spectator C
+久奈浜ＦＣ部一同	Kunahama FC Club
+高藤ＦＣ部一同	Takafuji FC Club
+選択肢	Choice
+■第一話■	- Episode 1 -
+■第二話■	- Episode 2 -
+■第三話■	- Episode 3 -
+■第四話■	- Episode 4 -
+■第五話■	- Episode 5 -
+■第六話■	- Episode 6 -
+そして翌日。	And the next day.
+翌日。	The next day.
+合宿２日目。	Training camp, day two.
+合宿最終日。	Training camp, last day.
+そして、当日。	And then, the day came.
+今日は始業式。	Today is the opening ceremony.
+練習後。	After practice.
+よっ、と。	Hup.
+俺は街に戻った。	I headed back into town.
+目の前の女の子に…	The girl in front of me...
+明日香の問いに…	Asuka's question...
+真白に聞いてみる	Ask Mashiro...
+莉佳にお礼を…	Thanking Rika...
+明日香の身体能力を生かすには…	To make the most of Asuka's athleticism...
+明日香にそのことを…	About telling Asuka...
+みさきに何て言う？	What do I say to Misaki?
+莉佳との夜間練習を…	Night practice with Rika...
+帰ろうとするみさきに…	As Misaki turns to leave...
+明日香のお願いを…	Asuka's request...
+真白の問いに…	Mashiro's question...
+莉佳の問いに…	Rika's question...
+みさきの休部希望に…	Misaki wants to quit the club for a while...

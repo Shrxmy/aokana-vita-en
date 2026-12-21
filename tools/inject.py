@@ -9,7 +9,7 @@ import collections, re, struct, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import align, dcfs, dcvm, font
+import align, choices, dcfs, dcvm, font
 
 QUOTE = '<a>(“)'  # dialogue tag: the game hangs wrapped rows under the mark (an ASCII " breaks it)
 
@@ -31,15 +31,36 @@ def build_line(en, talk):
     return (QUOTE + text + '”' if talk else text), len(rows)
 
 
+STRINGS = Path(__file__).resolve().parents[1] / 'translation' / 'strings.tsv'
+
+
+def string_table(learned):
+    """Exact Japanese string -> English for names, captions and prompts: the hand-made table
+    plus the speaker names learned from voiced lines, with 'A・B' names joined from the parts."""
+    table = {jp: next(iter(en)) for jp, en in learned.items() if len(en) == 1}
+    for row in STRINGS.read_text(encoding='utf-8').splitlines()[1:]:
+        if row and not row.startswith('#') and '\t' in row:
+            jp, en = row.split('\t', 1)
+            if jp != 'japanese': table[jp] = en
+    return table
+
+
+def name_for(s, table):
+    if s in table: return table[s]
+    parts = s.split('・')
+    if len(parts) > 1 and all(p in table for p in parts): return ' & '.join(table[p] for p in parts)
+
+
 def main(en_dir, mapf, romf, out):
     out = Path(out); out.mkdir(exist_ok=True)
     sw = align.switch_lines(en_dir)
     files = dict(align.vita_files(mapf, romf))
-    pairs = {k: align.align(sw, vm) for k, vm in files.items()}
-    names = align.learn_names(sw, pairs)
+    where = align.voice_index(sw); names = align.speakers(sw, files, where)
+    pairs = {k: align.align(sw, vm, where, names) for k, vm in files.items()}
+    table, selects, used = string_table(names), choices.switch_selects(en_dir), collections.Counter()
     todo, stats, changed = [], collections.Counter(), {}
     for k, vm in files.items():
-        want = collections.defaultdict(set)  # string index -> English wanted by its push sites
+        want, menu = {}, choices.menus(vm)  # string indices that get English; choice menus (before any edit)
         site = []
         for ((at, i, voice, name), pos, why), verdict in zip(pairs[k], align.check(sw, vm, pairs[k], names)):
             if verdict != 'ok':
@@ -47,21 +68,29 @@ def main(en_dir, mapf, romf, out):
             text, n = build_line(sw[pos[0]][pos[1]][2], vm.text[i].startswith('<a>('))
             if n > 3:
                 stats['long'] += 1; todo.append((k, i, 'long', vm.text[i], sw[pos[0]][pos[1]][2])); continue
-            want[i].add(text); site.append((at, i, text)); stats['ok'] += 1
-        kept = set()
-        # One Japanese string, several English lines: each push gets its own string, except one
-        # site keeps the original index, preferably a one-byte push, which can't point past 255.
-        for at, i, text in sorted(site, key=lambda s: vm.code[s[0] - 1] == 0x31):
-            if len(want[i]) == 1 or i not in kept:
-                vm.raw[i] = encode(text); kept.add(i); continue
+            want[i] = True; site.append((at, i, text)); stats['ok'] += 1
+        # One Japanese string can be pushed by several lines with different English. The string
+        # takes the most common English; other lines get a new string, unless their push is the
+        # one-byte form and the new index would pass 255: those share the common English (they
+        # are almost all interjections like "......" or "Yes!").
+        common = {i: collections.Counter(t for _, j, t in site if j == i).most_common(1)[0][0] for i in want}
+        for i, text in common.items(): vm.raw[i] = encode(text)
+        for at, i, text in site:
+            if text == common[i]: continue
             j = len(vm.raw)
             if vm.code[at - 1] == 0x31: vm.code[at:at + 2] = struct.pack('<H', j)
             elif j < 256: vm.code[at] = j
-            else: stats['split-u8'] += 1; todo.append((k, i, 'shared', vm.text[i], text)); continue
+            else: stats['shared'] += 1; continue
             vm.raw.append(encode(text)); stats['split'] += 1
-        for i, s in enumerate(vm.text):  # speaker names
-            if s in names and len(names[s]) == 1:
-                vm.raw[i] = encode(next(iter(names[s])))
+        sfile = collections.Counter(pos[0] for _, pos, _ in pairs[k] if pos).most_common(1)
+        for prompt, opts in menu:  # menus pair up with the Switch selects in order
+            f = sfile[0][0]; sel = selects[f][used[f]] if used[f] < len(selects[f]) else None; used[f] += 1
+            if sel and len(sel) == len(opts):
+                for i, en in zip(opts, sel): vm.raw[i] = encode(ascii_text(en)); want[i] = True; stats['choice'] += 1
+            else: todo.append((k, opts[0], 'choice', vm.text[opts[0]], ''))
+        for i, t in enumerate(vm.text):  # speaker names, captions, prompts
+            en = None if i in want else name_for(t, table)
+            if en: vm.raw[i] = encode(en); stats['string'] += 1
         changed[k] = vm.build()
     m, r = dcfs.repack(mapf, romf, changed)
     (out / 'script.map').write_bytes(m); (out / 'script.rom').write_bytes(r)
