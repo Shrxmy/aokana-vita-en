@@ -49,9 +49,19 @@ def score(vm, line, s, names):
     at, i, voice, name = line
     v, n, t = s
     jp = len(re.sub(r'<[^>]*>(\(.\))?', '', vm.text[i]))
-    sc = 2 if ('<a>(' in vm.text[i]) == (n is not None) else -3
+    quoted = vm.text[i].startswith('<a>(『)')  # a phone voice or a remembered line: the Switch may show it either way
+    sc = 2 if ('<a>(' in vm.text[i]) == (n is not None) else 0 if quoted else -3
     if name and n and names.get(name): sc += 2 if n in names[name] else -3
-    return sc - 1.5 * abs(math.log((len(t) + 5) / (2.3 * jp + 5)))
+    return sc + cues(vm.text[i], t, n, names) - 1.5 * abs(math.log((len(t) + 5) / (2.3 * jp + 5)))
+
+
+def cues(jp, en, n, names):
+    """Content both scripts share, so a dropped line doesn't shift its neighbour onto the wrong
+    Vita line: who's mentioned, a quoted narration line, the closing ! or ?."""
+    sc = sum(1.5 for j, e in names.items() if len(j) > 1 and len(e) == 1 and j in jp and next(iter(e)).split()[0] in en)
+    if n is None and jp.startswith('<a>(『)') and en.startswith('"'): sc += 1.5
+    end = jp.rstrip('」』'); en = en.rstrip('"')
+    return sc + sum(0.5 for c in '!?' if end.endswith((c, chr(ord(c) + 0xFEE0))) and en.endswith(c))
 
 
 def dp(vm, lines, S, names, free_ends):
@@ -115,7 +125,7 @@ def check(sw, vm, pairs, names):
             yield why; continue
         v, n, t = sw[pos[0]][pos[1]]
         vita_talk = '<a>(' in vm.text[i]
-        if vita_talk != (n is not None): yield 'kind'
+        if vita_talk != (n is not None) and not vm.text[i].startswith('<a>(『)'): yield 'kind'
         elif why != 'voice' and name and n and names.get(name) and n not in names[name]: yield 'name'
         else: yield 'ok'
 

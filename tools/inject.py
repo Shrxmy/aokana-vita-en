@@ -15,7 +15,7 @@ QUOTE = '<a>(“)'  # dialogue tag: the game hangs wrapped rows under the mark (
 
 
 def ascii_text(s):
-    s = re.sub(r'</?i>', '', s)
+    s = re.sub(r'<[^>]*>', '', s)  # Switch markup: <i>, <T n> pauses, <color=...>
     for a, b in {'“': '"', '”': '"', '‘': "'", '’': "'", '…': '...', '—': '--', '–': '-', 'é': 'e', 'ō': 'o', 'ū': 'u'}.items():
         s = s.replace(a, b)
     return s
@@ -26,12 +26,27 @@ def encode(s):
 
 
 def build_line(en, talk):
-    rows = font.wrap(ascii_text(en), indent=font.width('“') if talk else 0)
+    if en.startswith('='): en, talk = en[1:], False  # hand line that must not get the quote marks
+    if talk and len(en) > 1 and en[0] == en[-1] == '"': en = en[1:-1]  # a quoted thought: the tag adds the quotes
+    ind = font.width('“') if talk else 0
+    rows = [r for part in ascii_text(en).split('\\n') for r in font.wrap(part.strip(), indent=ind)]  # \n: a forced break
     text = '\n'.join(rows)
     return (QUOTE + text + '”' if talk else text), len(rows)
 
 
 STRINGS = Path(__file__).resolve().parents[1] / 'translation' / 'strings.tsv'
+LINES = Path(__file__).resolve().parents[1] / 'translation' / 'lines.tsv'
+
+
+def overrides():
+    """'file:index' of a Vita line -> hand-written English: Vita-only lines the Switch script
+    doesn't have, and Switch lines condensed to fit three rows."""
+    out = {}
+    if LINES.exists():
+        for row in LINES.read_text(encoding='utf-8').splitlines()[1:]:
+            if row and not row.startswith('#'):
+                key, en = row.split('\t')[:2]; out[key] = en
+    return out
 
 
 def string_table(learned):
@@ -58,16 +73,19 @@ def main(en_dir, mapf, romf, out):
     where = align.voice_index(sw); names = align.speakers(sw, files, where)
     pairs = {k: align.align(sw, vm, where, names) for k, vm in files.items()}
     table, selects, used = string_table(names), choices.switch_selects(en_dir), collections.Counter()
+    hand = overrides()
     todo, stats, changed = [], collections.Counter(), {}
     for k, vm in files.items():
         want, menu = {}, choices.menus(vm)  # string indices that get English; choice menus (before any edit)
         site = []
         for ((at, i, voice, name), pos, why), verdict in zip(pairs[k], align.check(sw, vm, pairs[k], names)):
-            if verdict != 'ok':
+            en = hand.get(f'{k}:{i}') or (sw[pos[0]][pos[1]][2] if verdict == 'ok' else None)
+            if en is None:
                 stats[verdict] += 1; todo.append((k, i, verdict, vm.text[i], '')); continue
-            text, n = build_line(sw[pos[0]][pos[1]][2], vm.text[i].startswith('<a>('))
-            if n > 3:
-                stats['long'] += 1; todo.append((k, i, 'long', vm.text[i], sw[pos[0]][pos[1]][2])); continue
+            text, n = build_line(en, vm.text[i].startswith('<a>('))
+            if n > font.ROWS:
+                stats['long'] += 1; todo.append((k, i, 'long', vm.text[i], en)); continue
+            stats['hand'] += f'{k}:{i}' in hand
             want[i] = True; site.append((at, i, text)); stats['ok'] += 1
         # One Japanese string can be pushed by several lines with different English. The string
         # takes the most common English; other lines get a new string, unless their push is the
