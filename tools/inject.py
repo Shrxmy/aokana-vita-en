@@ -11,7 +11,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import align, choices, dcfs, dcvm, font
 
-QUOTE = '<a>(“)'  # dialogue tag: the game hangs wrapped rows under the mark (an ASCII " breaks it)
 
 
 def ascii_text(s):
@@ -25,13 +24,18 @@ def encode(s):
     return s.encode('cp932', 'replace')
 
 
-def build_line(en, talk):
-    if en.startswith('='): en, talk = en[1:], False  # hand line that must not get the quote marks
-    if talk and len(en) > 1 and en[0] == en[-1] == '"': en = en[1:-1]  # a quoted thought: the tag adds the quotes
-    ind = font.width('“') if talk else 0
+def build_line(en, jp):
+    """English for the message box, wrapped, in the same kind of tag the Japanese line used. The game
+    hangs wrapped rows under the opening mark; an ASCII \" breaks the tag, so speech gets “ ”."""
+    mark = jp[4] if jp.startswith('<a>(') else None
+    if en.startswith('='): en, mark = en[1:], None  # hand line that must not get the marks
+    if mark == '（': opening, closing, strip = '（', '）', '()'  # a thought
+    elif mark: opening, closing, strip = '“', '”', '""'
+    if mark and len(en) > 1 and en[0] == strip[0] and en[-1] == strip[1]: en = en[1:-1]  # the tag adds them
+    ind = font.width(opening) if mark else 0
     rows = [r for part in ascii_text(en).split('\\n') for r in font.wrap(part.strip(), indent=ind)]  # \n: a forced break
     text = font.gap_text('\n'.join(rows))
-    return (QUOTE + text + '”' if talk else text), len(rows)
+    return (f'<a>({opening}){text}{closing}' if mark else text), len(rows)
 
 
 STRINGS = Path(__file__).resolve().parents[1] / 'translation' / 'strings.tsv'
@@ -49,15 +53,15 @@ def overrides():
     return out
 
 
+def hand_strings():
+    """strings.tsv: exact Japanese string -> English for names, captions, titles and prompts."""
+    rows = (r.split('\t', 1) for r in STRINGS.read_text(encoding='utf-8').splitlines() if '\t' in r and r[0] != '#')
+    return {jp: en for jp, en in rows if jp != 'japanese'}
+
+
 def string_table(learned):
-    """Exact Japanese string -> English for names, captions and prompts: the hand-made table
-    plus the speaker names learned from voiced lines, with 'A・B' names joined from the parts."""
-    table = {jp: next(iter(en)) for jp, en in learned.items() if len(en) == 1}
-    for row in STRINGS.read_text(encoding='utf-8').splitlines()[1:]:
-        if row and not row.startswith('#') and '\t' in row:
-            jp, en = row.split('\t', 1)
-            if jp != 'japanese': table[jp] = en
-    return table
+    """The hand table plus the speaker names learned from voiced lines."""
+    return {**{jp: next(iter(en)) for jp, en in learned.items() if len(en) == 1}, **hand_strings()}
 
 
 def name_for(s, table):
@@ -82,7 +86,7 @@ def main(en_dir, mapf, romf, out):
             en = hand.get(f'{k}:{i}') or (sw[pos[0]][pos[1]][2] if verdict == 'ok' else None)
             if en is None:
                 stats[verdict] += 1; todo.append((k, i, verdict, vm.text[i], '')); continue
-            text, n = build_line(en, vm.text[i].startswith('<a>('))
+            text, n = build_line(en, vm.text[i])
             if n > font.ROWS:
                 stats['long'] += 1; todo.append((k, i, 'long', vm.text[i], en)); continue
             stats['hand'] += f'{k}:{i}' in hand
@@ -104,16 +108,21 @@ def main(en_dir, mapf, romf, out):
         for prompt, opts in menu:  # menus pair up with the Switch selects in order
             f = sfile[0][0]; sel = selects[f][used[f]] if used[f] < len(selects[f]) else None; used[f] += 1
             if sel and len(sel) == len(opts):
-                for i, en in zip(opts, sel): vm.raw[i] = encode(ascii_text(en)); want[i] = True; stats['choice'] += 1
+                for i, en in zip(opts, sel): vm.raw[i] = encode(font.gap_text(ascii_text(en))); want[i] = True; stats['choice'] += 1
             else: todo.append((k, opts[0], 'choice', vm.text[opts[0]], ''))
         for i, t in enumerate(vm.text):  # speaker names, captions, prompts
             en = None if i in want else name_for(t, table)
-            if en: vm.raw[i] = encode(en); stats['string'] += 1
+            if en: vm.raw[i] = encode(font.gap_text(en)); stats['string'] += 1
         changed[k] = vm.build()
+    ui = hand_strings()  # menus and prompts: only the hand table, since the clock extra keys files by character name
+    for k, vm in align.vita_files(mapf, romf, ('init', 'script')):
+        hits = [i for i, t in enumerate(vm.text) if t in ui]
+        for i in hits: vm.raw[i] = encode(font.gap_text(ui[vm.text[i]])); stats['ui'] += 1
+        if hits: changed[k] = vm.build()
     m, r = dcfs.repack(mapf, romf, changed)
     (out / 'script.map').write_bytes(m); (out / 'script.rom').write_bytes(r)
     rmap, rrom = Path(mapf).with_name('rodata.map'), Path(romf).with_name('rodata.rom')
-    fonts = {k: font.patch(dcfs.read(open(rrom, 'rb'), b)[0]) for d, k, h, b, _ in dcfs.index(rmap) if d == 'font' and k in font.TWINS}
+    fonts = {k: font.patch(dcfs.read(open(rrom, 'rb'), b)[0]) for d, k, h, b, _ in dcfs.index(rmap) if d == 'font'}
     m, r = dcfs.repack(rmap, rrom, fonts)
     (out / 'rodata.map').write_bytes(m); (out / 'rodata.rom').write_bytes(r)
     with open(out / 'todo.tsv', 'w', encoding='utf-8') as f:

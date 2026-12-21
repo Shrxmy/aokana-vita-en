@@ -1,8 +1,8 @@
 """Measures English the way the game lays it out, and patches the font so it reads well.
 
-The message font is rodata.rom font/4 (fonts 2 and 5 are near twins): a PACK holding a swizzled
-1024x1024 GXT atlas followed by a 'BFNT' table (32-byte header, then 10-byte glyphs: x, y u16,
-w, h u8, x/y offset s8, advance u8, flag u8). Glyph i is ASCII 0x20 + i.
+The message font is rodata.rom font/4; every font in that folder gets the same patch. Each is a
+PACK holding a swizzled 1024x1024 GXT atlas followed by a 'BFNT' table (32-byte header, then
+10-byte glyphs: x, y u16, w, h u8, x/y offset s8, advance u8, flag u8). Glyph i is ASCII 0x20 + i.
 
 The engine ignores the advance of ' ' and '!' and draws both about full width, so English came
 out with huge gaps ("Yeah !  Goodbye !"). The patch turns the unused ` into a blank glyph one unit
@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import dcfs
 
-FONT, TWINS = 4, (2, 4, 5)
+FONT = 4
 GAP, BANG = '`', '|'
 FITS = [(1, 943), (1, 934), (2, 996), (1, 926), (2, 987), (0, 884)]  # (tracking, widest row seen to fit)
 FULL = 25  # anything outside ASCII is a full-width glyph

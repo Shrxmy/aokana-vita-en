@@ -67,3 +67,201 @@ japanese	english
 真白の問いに…	Mashiro's question...
 莉佳の問いに…	Rika's question...
 みさきの休部希望に…	Misaki wants to quit the club for a while...
+# Episode and match titles (init/55 and each scene's caption), and system prompts.
+― 彼方の向こうに ―	― Beyond the Horizon ―
+― 最終話　ありがと、先輩 ―	― Final Episode　Thanks, Senpai ―
+― 最終話　みさきVS乾(秋大会) ―	― Final Episode　Misaki vs. Inui (Fall Tournament) ―
+― 最終話　みさきVS明日香(秋大会) ―	― Final Episode　Misaki vs. Asuka (Fall Tournament) ―
+― 最終話　みさきVS紫苑(練習試合) ―	― Final Episode　Misaki vs. Shion (Practice Match) ―
+― 最終話　みさきVS繭(秋大会) ―	― Final Episode　Misaki vs. Mayu (Fall Tournament) ―
+― 最終話　みさきVS覆面選手(秋大会) ―	― Final Episode　Misaki vs. Masked Skywalker (Fall Tournament) ―
+― 最終話　みさきVS覆面選手(練習試合)１ ―	― Final Episode　Misaki vs. Masked Skywalker (Practice Match 1) ―
+― 最終話　みさきVS覆面選手(練習試合)２ ―	― Final Episode　Misaki vs. Masked Skywalker (Practice Match 2) ―
+― 最終話　みさきVS覆面選手(練習試合)３ ―	― Final Episode　Misaki vs. Masked Skywalker (Practice Match 3) ―
+― 最終話　みさき特訓中 ―	― Final Episode　Misaki's Special Training ―
+― 最終話　みさき背面飛行特訓中 ―	― Final Episode　Misaki's Inverted Flight Training ―
+― 最終話　シトーくんシミュレーション ―	― Final Episode　Mr. Shitou Simulation ―
+― 最終話　変わらないもの ―	― Final Episode　What Never Changes ―
+― 最終話　届けたい気持ち ―	― Final Episode　Feelings I Want to Reach You ―
+― 最終話　明日香VS乾(秋大会) ―	― Final Episode　Asuka vs. Inui (Fall Tournament) ―
+― 最終話　明日香VS繭(秋大会) ―	― Final Episode　Asuka vs. Mayu (Fall Tournament) ―
+― 最終話　明日香VS葵(練習試合) ―	― Final Episode　Asuka vs. Aoi (Practice Match) ―
+― 最終話　晶也VSみさき ―	― Final Episode　Masaya vs. Misaki ―
+― 最終話　真白VSみさき(最終決戦) ―	― Final Episode　Mashiro vs. Misaki (Final Battle) ―
+― 最終話　真白VSみさき(練習試合) ―	― Final Episode　Mashiro vs. Misaki (Practice Match) ―
+― 最終話　莉佳VS明日香(練習試合)１ ―	― Final Episode　Rika vs. Asuka (Practice Match 1) ―
+― 最終話　莉佳VS明日香(練習試合)２ ―	― Final Episode　Rika vs. Asuka (Practice Match 2) ―
+― 最終話　莉佳VS有梨華(秋大会) ―	― Final Episode　Rika vs. Arika (Fall Tournament) ―
+― 最終話　莉佳VS黒渕(秋大会) ―	― Final Episode　Rika vs. Kurobuchi (Fall Tournament) ―
+― 最終話　蒼の彼方へ ―	― Final Episode　Beyond the Blue ―
+― 第一話　明日香VS佐藤院(野良試合) ―	― Episode 1　Asuka vs. Satouin (Pickup Match) ―
+― 第一話　飛び方を、教えてください ―	― Episode 1　Teach Me How to Fly ―
+― 第七話　あたし、FCをやめるから ―	― Episode 7　I'm Quitting FC ―
+― 第七話　人間キャッチボール１ ―	― Episode 7　Human Catch 1 ―
+― 第七話　人間キャッチボール２ ―	― Episode 7　Human Catch 2 ―
+― 第七話　小さくても勇気 ―	― Episode 7　Small but Brave ―
+― 第七話　強がる優等生 ―	― Episode 7　The Honor Student Who Acts Tough ―
+― 第七話　明日香VSみさき・真白・紫苑 ―	― Episode 7　Asuka vs. Misaki, Mashiro & Shion ―
+― 第七話　明日香VS乾(練習試合) ―	― Episode 7　Asuka vs. Inui (Practice Match) ―
+― 第七話　明日香VS佐藤院(練習試合) ―	― Episode 7　Asuka vs. Satouin (Practice Match) ―
+― 第七話　明日香VS晶也 ―	― Episode 7　Asuka vs. Masaya ―
+― 第七話　明日香VS真藤(練習試合)１ ―	― Episode 7　Asuka vs. Shindou (Practice Match 1) ―
+― 第七話　明日香VS真藤(練習試合)２ ―	― Episode 7　Asuka vs. Shindou (Practice Match 2) ―
+― 第七話　明日香VS莉佳(夜間自主練習) ―	― Episode 7　Asuka vs. Rika (Night Practice) ―
+― 第七話　明日香VS黒渕(練習試合) ―	― Episode 7　Asuka vs. Kurobuchi (Practice Match) ―
+― 第七話　海凌学園調査中 ―	― Episode 7　Scouting Kairyou Academy ―
+― 第七話　真白VS莉佳(練習試合) ―	― Episode 7　Mashiro vs. Rika (Practice Match) ―
+― 第七話　空を飛ぶ夢 ―	― Episode 7　A Dream of Flying ―
+― 第七話　莉佳・みさき黒渕対策特訓中 ―	― Episode 7　Rika & Misaki's Anti-Kurobuchi Training ―
+― 第七話　莉佳・真白後ろ向き練習 ―	― Episode 7　Rika & Mashiro's Backward Practice ―
+― 第三話　みさきVS真藤(練習試合) ―	― Episode 3　Misaki vs. Shindou (Practice Match) ―
+― 第三話　合宿２日目・スピーダー指導 ―	― Episode 3　Camp Day 2: Speeder Coaching ―
+― 第三話　好敵手たち ―	― Episode 3　Rivals ―
+― 第三話　好敵手たちアフター ―	― Episode 3　Rivals: After ―
+― 第三話　明日香VS莉佳(練習試合) ―	― Episode 3　Asuka vs. Rika (Practice Match) ―
+― 第二話　みさきVS紫苑(模擬試合) ―	― Episode 2　Misaki vs. Shion (Mock Match) ―
+― 第二話　空の上のサーカス ―	― Episode 2　The Circus Above the Sky ―
+― 第五話　嵐の前の ―	― Episode 5　Before the Storm ―
+― 第六話　みさきVS真藤(夏大会) ―	― Episode 6　Misaki vs. Shindou (Summer Tournament) ―
+― 第六話　みさきVS莉佳(夏大会) ―	― Episode 6　Misaki vs. Rika (Summer Tournament) ―
+― 第六話　明日香VS真藤(夏大会) ―	― Episode 6　Asuka vs. Shindou (Summer Tournament) ―
+― 第六話　決戦、そして ―	― Episode 6　The Showdown, and Then ―
+― 第六話　真白VS佐藤院(夏大会) ―	― Episode 6　Mashiro vs. Satouin (Summer Tournament) ―
+― 第六話　真藤VS乾(夏大会) ―	― Episode 6　Shindou vs. Inui (Summer Tournament) ―
+― 第六話　紫苑VS乾(夏大会) ―	― Episode 6　Shion vs. Inui (Summer Tournament) ―
+― 第四話　みさきイメージトレーニング ―	― Episode 4　Misaki's Image Training ―
+― 第四話　わたしだって、戦いたい ―	― Episode 4　I Want to Fight Too ―
+■グランドエンディング■	- Grand Ending -
+■最終話（みさき）■	- Final Episode (Misaki) -
+■最終話（明日香）■	- Final Episode (Asuka) -
+■最終話（真白）■	- Final Episode (Mashiro) -
+■最終話（莉佳）■	- Final Episode (Rika) -
+■第一話■	- Episode 1 -
+■第七話（みさき）■	- Episode 7 (Misaki) -
+■第七話（明日香）■	- Episode 7 (Asuka) -
+■第七話（真白）■	- Episode 7 (Mashiro) -
+■第七話（莉佳）■	- Episode 7 (Rika) -
+■第三話■	- Episode 3 -
+■第二話■	- Episode 2 -
+■第五話■	- Episode 5 -
+■第六話■	- Episode 6 -
+■第四話■	- Episode 4 -
+みさきルート最終話／みさき特訓中	Misaki Route Final Episode / Misaki's Special Training
+みさきルート最終話／みさき背面飛行特訓中	Misaki Route Final Episode / Misaki's Inverted Flight Training
+みさきルート最終話／みさきＶＳ乾（秋大会）	Misaki Route Final Episode / Misaki vs. Inui (Fall Tournament)
+みさきルート最終話／みさきＶＳ明日香（秋大会）	Misaki Route Final Episode / Misaki vs. Asuka (Fall Tournament)
+みさきルート最終話／みさきＶＳ紫苑（練習試合）	Misaki Route Final Episode / Misaki vs. Shion (Practice Match)
+みさきルート最終話／みさきＶＳ繭（秋大会）	Misaki Route Final Episode / Misaki vs. Mayu (Fall Tournament)
+みさきルート最終話／みさきＶＳ覆面選手（秋大会）	Misaki Route Final Episode / Misaki vs. Masked Skywalker (Fall Tournament)
+みさきルート最終話／みさきＶＳ覆面選手（練習試合）１	Misaki Route Final Episode / Misaki vs. Masked Skywalker (Practice Match 1)
+みさきルート最終話／みさきＶＳ覆面選手（練習試合）２	Misaki Route Final Episode / Misaki vs. Masked Skywalker (Practice Match 2)
+みさきルート最終話／みさきＶＳ覆面選手（練習試合）３	Misaki Route Final Episode / Misaki vs. Masked Skywalker (Practice Match 3)
+みさきルート最終話／シトーくんシミュレーション	Misaki Route Final Episode / Mr. Shitou Simulation
+みさきルート第７話／明日香ＶＳ佐藤院（練習試合）	Misaki Route Episode 7 / Asuka vs. Satouin (Practice Match)
+明日香ルート最終話／みさきＶＳ繭（秋大会）	Asuka Route Final Episode / Misaki vs. Mayu (Fall Tournament)
+明日香ルート最終話／明日香ＶＳ乾（秋大会）	Asuka Route Final Episode / Asuka vs. Inui (Fall Tournament)
+明日香ルート最終話／明日香ＶＳ繭（秋大会）	Asuka Route Final Episode / Asuka vs. Mayu (Fall Tournament)
+明日香ルート最終話／明日香ＶＳ葵（練習試合）	Asuka Route Final Episode / Asuka vs. Aoi (Practice Match)
+明日香ルート第７話／明日香ＶＳみさき・真白・紫苑（１対３練習）	Asuka Route Episode 7 / Asuka vs. Misaki, Mashiro & Shion (1-on-3 Practice)
+明日香ルート第７話／明日香ＶＳ乾（練習試合）	Asuka Route Episode 7 / Asuka vs. Inui (Practice Match)
+明日香ルート第７話／明日香ＶＳ晶也	Asuka Route Episode 7 / Asuka vs. Masaya
+明日香ルート第７話／明日香ＶＳ真藤（練習試合）１	Asuka Route Episode 7 / Asuka vs. Shindou (Practice Match 1)
+明日香ルート第７話／明日香ＶＳ真藤（練習試合）２	Asuka Route Episode 7 / Asuka vs. Shindou (Practice Match 2)
+明日香ルート第７話／明日香ＶＳ莉佳（夜間自主練習）	Asuka Route Episode 7 / Asuka vs. Rika (Night Practice)
+明日香ルート第７話／海凌学園調査中	Asuka Route Episode 7 / Scouting Kairyou Academy
+最終話　ありがと、先輩	Final Episode　Thanks, Senpai
+最終話　みさきVS乾(秋大会)	Final Episode　Misaki vs. Inui (Fall Tournament)
+最終話　みさきVS明日香(秋大会)	Final Episode　Misaki vs. Asuka (Fall Tournament)
+最終話　みさきVS紫苑(練習試合)	Final Episode　Misaki vs. Shion (Practice Match)
+最終話　みさきVS繭(秋大会)	Final Episode　Misaki vs. Mayu (Fall Tournament)
+最終話　みさきVS覆面選手(秋大会)	Final Episode　Misaki vs. Masked Skywalker (Fall Tournament)
+最終話　みさきVS覆面選手(練習試合)１	Final Episode　Misaki vs. Masked Skywalker (Practice Match 1)
+最終話　みさきVS覆面選手(練習試合)２	Final Episode　Misaki vs. Masked Skywalker (Practice Match 2)
+最終話　みさきVS覆面選手(練習試合)３	Final Episode　Misaki vs. Masked Skywalker (Practice Match 3)
+最終話　みさき特訓中	Final Episode　Misaki's Special Training
+最終話　みさき背面飛行特訓中	Final Episode　Misaki's Inverted Flight Training
+最終話　シトーくんシミュレーション	Final Episode　Mr. Shitou Simulation
+最終話　変わらないもの	Final Episode　What Never Changes
+最終話　届けたい気持ち	Final Episode　Feelings I Want to Reach You
+最終話　明日香VS乾(秋大会)	Final Episode　Asuka vs. Inui (Fall Tournament)
+最終話　明日香VS繭(秋大会)	Final Episode　Asuka vs. Mayu (Fall Tournament)
+最終話　明日香VS葵(練習試合)	Final Episode　Asuka vs. Aoi (Practice Match)
+最終話　晶也VSみさき	Final Episode　Masaya vs. Misaki
+最終話　真白VSみさき(最終決戦)	Final Episode　Mashiro vs. Misaki (Final Battle)
+最終話　真白VSみさき(練習試合)	Final Episode　Mashiro vs. Misaki (Practice Match)
+最終話　莉佳VS明日香(練習試合)１	Final Episode　Rika vs. Asuka (Practice Match 1)
+最終話　莉佳VS明日香(練習試合)２	Final Episode　Rika vs. Asuka (Practice Match 2)
+最終話　莉佳VS有梨華(秋大会)	Final Episode　Rika vs. Arika (Fall Tournament)
+最終話　莉佳VS黒渕(秋大会)	Final Episode　Rika vs. Kurobuchi (Fall Tournament)
+最終話　蒼の彼方へ	Final Episode　Beyond the Blue
+真白ルート最終話／晶也ＶＳみさき	Mashiro Route Final Episode / Masaya vs. Misaki
+真白ルート最終話／真白ＶＳみさき（最終決戦）	Mashiro Route Final Episode / Mashiro vs. Misaki (Final Battle)
+真白ルート最終話／真白ＶＳみさき（練習試合）	Mashiro Route Final Episode / Mashiro vs. Misaki (Practice Match)
+真白ルート第７話／真白ＶＳ莉佳（練習試合）	Mashiro Route Episode 7 / Mashiro vs. Rika (Practice Match)
+第一話　明日香VS佐藤院(野良試合)	Episode 1　Asuka vs. Satouin (Pickup Match)
+第一話　飛び方を、教えてください	Episode 1　Teach Me How to Fly
+第七話　あたし、FCをやめるから	Episode 7　I'm Quitting FC
+第七話　人間キャッチボール１	Episode 7　Human Catch 1
+第七話　人間キャッチボール２	Episode 7　Human Catch 2
+第七話　小さくても勇気	Episode 7　Small but Brave
+第七話　強がる優等生	Episode 7　The Honor Student Who Acts Tough
+第七話　明日香VSみさき・真白・紫苑	Episode 7　Asuka vs. Misaki, Mashiro & Shion
+第七話　明日香VS乾(練習試合)	Episode 7　Asuka vs. Inui (Practice Match)
+第七話　明日香VS佐藤院(練習試合)	Episode 7　Asuka vs. Satouin (Practice Match)
+第七話　明日香VS晶也	Episode 7　Asuka vs. Masaya
+第七話　明日香VS真藤(練習試合)１	Episode 7　Asuka vs. Shindou (Practice Match 1)
+第七話　明日香VS真藤(練習試合)２	Episode 7　Asuka vs. Shindou (Practice Match 2)
+第七話　明日香VS莉佳(夜間自主練習)	Episode 7　Asuka vs. Rika (Night Practice)
+第七話　明日香VS黒渕(練習試合)	Episode 7　Asuka vs. Kurobuchi (Practice Match)
+第七話　海凌学園調査中	Episode 7　Scouting Kairyou Academy
+第七話　真白VS莉佳(練習試合)	Episode 7　Mashiro vs. Rika (Practice Match)
+第七話　空を飛ぶ夢	Episode 7　A Dream of Flying
+第七話　莉佳・みさき黒渕対策特訓中	Episode 7　Rika & Misaki's Anti-Kurobuchi Training
+第七話　莉佳・真白後ろ向き練習	Episode 7　Rika & Mashiro's Backward Practice
+第三話　みさきVS真藤(練習試合)	Episode 3　Misaki vs. Shindou (Practice Match)
+第三話　合宿２日目・スピーダー指導	Episode 3　Camp Day 2: Speeder Coaching
+第三話　好敵手たち	Episode 3　Rivals
+第三話　好敵手たちアフター	Episode 3　Rivals: After
+第三話　明日香VS莉佳(練習試合)	Episode 3　Asuka vs. Rika (Practice Match)
+第二話　みさきVS紫苑(模擬試合)	Episode 2　Misaki vs. Shion (Mock Match)
+第二話　空の上のサーカス	Episode 2　The Circus Above the Sky
+第五話　嵐の前の	Episode 5　Before the Storm
+第六話　みさきVS真藤(夏大会)	Episode 6　Misaki vs. Shindou (Summer Tournament)
+第六話　みさきVS莉佳(夏大会)	Episode 6　Misaki vs. Rika (Summer Tournament)
+第六話　明日香VS真藤(夏大会)	Episode 6　Asuka vs. Shindou (Summer Tournament)
+第六話　決戦、そして	Episode 6　The Showdown, and Then
+第六話　真白VS佐藤院(夏大会)	Episode 6　Mashiro vs. Satouin (Summer Tournament)
+第六話　真藤VS乾(夏大会)	Episode 6　Shindou vs. Inui (Summer Tournament)
+第六話　紫苑VS乾(夏大会)	Episode 6　Shion vs. Inui (Summer Tournament)
+第四話　みさきイメージトレーニング	Episode 4　Misaki's Image Training
+第四話　わたしだって、戦いたい	Episode 4　I Want to Fight Too
+第１話／明日香ＶＳ佐藤院（野良試合）	Episode 1 / Asuka vs. Satouin (Pickup Match)
+第２話／みさきＶＳ紫苑（模擬試合）	Episode 2 / Misaki vs. Shion (Mock Match)
+第３話／みさきＶＳ真藤（練習試合）	Episode 3 / Misaki vs. Shindou (Practice Match)
+第３話／合宿２日目・スピーダー指導	Episode 3 / Camp Day 2: Speeder Coaching
+第３話／明日香ＶＳ莉佳（練習試合）	Episode 3 / Asuka vs. Rika (Practice Match)
+第４話／みさきイメージトレーニング	Episode 4 / Misaki's Image Training
+第６話／みさきＶＳ真藤（夏大会）	Episode 6 / Misaki vs. Shindou (Summer Tournament)
+第６話／みさきＶＳ莉佳（夏大会）	Episode 6 / Misaki vs. Rika (Summer Tournament)
+第６話／明日香ＶＳ真藤（夏大会）	Episode 6 / Asuka vs. Shindou (Summer Tournament)
+第６話／真白ＶＳ佐藤院（夏大会）	Episode 6 / Mashiro vs. Satouin (Summer Tournament)
+第６話／真藤ＶＳ乾（夏大会）	Episode 6 / Shindou vs. Inui (Summer Tournament)
+第６話／紫苑ＶＳ乾（夏大会）	Episode 6 / Shion vs. Inui (Summer Tournament)
+莉佳ルート最終話／莉佳ＶＳ明日香（練習試合）１	Rika Route Final Episode / Rika vs. Asuka (Practice Match 1)
+莉佳ルート最終話／莉佳ＶＳ明日香（練習試合）２	Rika Route Final Episode / Rika vs. Asuka (Practice Match 2)
+莉佳ルート最終話／莉佳ＶＳ有梨華（秋大会）	Rika Route Final Episode / Rika vs. Arika (Fall Tournament)
+莉佳ルート最終話／莉佳ＶＳ黒渕（秋大会）	Rika Route Final Episode / Rika vs. Kurobuchi (Fall Tournament)
+莉佳ルート第７話／人間キャッチボール１	Rika Route Episode 7 / Human Catch 1
+莉佳ルート第７話／人間キャッチボール２	Rika Route Episode 7 / Human Catch 2
+莉佳ルート第７話／明日香ＶＳ黒渕（練習試合）	Rika Route Episode 7 / Asuka vs. Kurobuchi (Practice Match)
+莉佳ルート第７話／莉佳・みさき黒渕対策特訓中	Rika Route Episode 7 / Rika & Misaki's Anti-Kurobuchi Training
+莉佳ルート第７話／莉佳・真白後ろ向き練習	Rika Route Episode 7 / Rika & Mashiro's Backward Practice
+■第三話アフター■	- Episode 3: After -
+Replayに戻りますか？	Return to Replay?
+おまけに戻りますか？	Return to Extras?
+タイトルに戻りますか？	Return to the title screen?
+ゲームをはじめますか？	Start the game?
+Extraに項目が追加されました。	New items have been added to Extra.
+次のチャプターへジャンプしますか？	Jump to the next chapter?
+高藤女子部員Ｄ・Ｅ	Takafuji Members D & E
+高藤女子部員ＡＢＣ	Takafuji Members A, B & C
