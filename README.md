@@ -34,6 +34,7 @@ the patch hasn't been tried on hardware yet.
 | `tools/align.py` | Pairs Vita lines with Switch lines and writes `align.json` for review. |
 | `tools/choices.py` | Finds the choice menus and pairs them with the Switch selects. |
 | `tools/font.py` | Measures English the way the game lays it out, and patches the fonts. |
+| `tools/pack.py` | Reads the PACK archives and decodes the menu pictures and title cards (needs numpy). |
 | `tools/inject.py` | Builds the English `script` and `rodata` archives. |
 
 ```sh
