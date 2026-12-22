@@ -155,6 +155,7 @@ def build(arc, maps, roms, out, pngs):
 
 
 def main(maps, roms, out, pngs=None):
+    Path(out).mkdir(exist_ok=True)
     with ProcessPoolExecutor() as pool: jobs = list(pool.map(build, ARCHIVES, *([x] * len(ARCHIVES) for x in (maps, roms, out, pngs))))
     used = set().union(*(u for u, _, _ in jobs)); bad = [b for _, bs, _ in jobs for b in bs]
     bad += [f'no such picture: {r[0]} "{r[-1]}"' for r in table('menus.tsv') if r not in used]

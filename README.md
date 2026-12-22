@@ -1,14 +1,10 @@
-# Aokana: Four Rhythms Across the Blue — PS Vita English Patch (work in progress)
+# Aokana: Four Rhythms Across the Blue, PS Vita English patch
 
-A fan translation of the Japanese PS Vita release of **Ao no Kanata no Four Rhythm**
-(PCSG00700). The plan is to carry the official English script from the Switch release
-onto the Vita, including the Vita-only scenarios, which the Switch English already has.
+An unofficial English patch for the Japanese PS Vita release of **Ao no Kanata no Four Rhythm**
+(PCSG00700). It brings the official English script from the Switch release to the Vita.
 
-**Status:** the script, menus and title cards are in English. Every one of the Vita's 45,000
-lines has English that fits its three-row text box, choices and speaker names included. The
-script has been played on a real Vita; the menus have only been checked in Vita3K so far. The
-title logo, the clock's date, and signs, phone screens and handwriting inside the artwork are
-still Japanese; the dialogue tells you what the phone screens say.
+**Work in progress: there's no download yet.** For now you have to build the patch from your own
+copies of the Vita and Switch games.
 
 <table>
   <tr>
@@ -27,23 +23,80 @@ still Japanese; the dialogue tells you what the phone screens say.
 
 *Screenshots from the patched game running in Vita3K.*
 
+## Status
+
+| Part | State |
+|---|---|
+| Story, choices and speaker names | In English, and played on a real Vita, but not every route to the end |
+| Menus, prompts and title cards | In English, only tested in Vita3K so far |
+| CG, Replay and Movie pages | In English, not opened in-game yet |
+| Title logo, clock date, signs and handwriting in the artwork | Still Japanese |
+| Phone screens | Still Japanese, but the dialogue covers what they say |
+
+## Playing
+
+The game keeps its Japanese button layout: **○ confirms and ✕ goes back.** Yes/No prompts start on No.
+
+| Input | Opens |
+|---|---|
+| □ | System menu |
+| △ | Backlog |
+| Hold L | Shortcuts: save, load, skip, auto |
+| Swipe right on the right half of the screen | Controls |
+
+## Building
+
+You need Python 3 with numpy and Pillow, and Windows for its Noto JP and Segoe Print fonts.
+
+1. Put the `.map` and `.rom` files of `script`, `rodata`, `other`, `ecg` and `kcg` from the Vita
+   game's `map/` and `rom/` folders into one folder, `vita/`.
+2. Get `system.dat` out of the Switch game with your own console keys, then extract its scripts:
+
+   ```sh
+   python -I tools/nsp.py ls    <game.nsp> <keys dir>
+   python -I tools/nsp.py romfs <game.nsp> <keys dir> <program.nca> <out dir> [path prefix]
+   python -I tools/dat.py x     system.dat <switch dir> scripts/
+   ```
+3. Build the script, then the menus:
+
+   ```sh
+   python -X utf8 tools/inject.py <switch dir>/scripts/en vita/script.map vita/script.rom build
+   python -X utf8 tools/menus.py vita vita build
+   ```
+4. With the [rePatch](https://github.com/dots-tb/rePatch-reDux0) plugin installed, copy the new
+   `.map` files to `ux0:rePatch/PCSG00700/map/` and the `.rom` files to `ux0:rePatch/PCSG00700/rom/`.
+
+`inject.py` also writes `todo.tsv`, which lists any line still in Japanese.
+
+To run the tests:
+
+```sh
+python tests/test_dat.py system.dat
+python tests/test_dcvm.py vita
+python tests/test_pack.py vita vita
+```
+
+## Fixing a translation
+
+The text lives in `translation/`. Rebuild after editing.
+
+| File | Holds |
+|---|---|
+| `lines.tsv` | Lines the Switch version doesn't have, and rewrites of ones that didn't fit or read badly |
+| `strings.tsv` | Names, titles and prompts |
+| `menus.tsv` | Labels painted onto menu pictures and title cards |
+| `messages.tsv` | Help lines and system prompts |
+
 ## How it works
 
-- `inject.py` pairs every Vita line with its Switch line (voice files first, then order and
-  content between them), wraps the English to the game's text box, and rebuilds
-  `script.rom`. Lines the Switch doesn't have, and Switch lines too long for three rows, come
-  from `translation/lines.tsv`; names, titles and prompts from `translation/strings.tsv`.
-- The game checks three sums on every script and silently skips one that fails (the
-  prologue jumps straight to episode 2). `dcvm.py` writes all three: a signed byte sum of the
-  strings, a rolling sum of the bytecode, and their total in the header.
-- The engine draws spaces and `!` about full width, whatever the font says. The patched
-  fonts in `rodata.rom` turn the unused `` ` `` and `|` into a normal space and `!`, and the
-  English uses those.
-- Menu labels are pictures. `menus.py` wipes each Japanese label and paints the English from
-  `translation/menus.tsv` in its place, and refuses to build if one doesn't fit. Prompts and
-  help lines come from `translation/messages.tsv`.
-
-## Tools
+- **Matching lines:** both versions share voice files, so voiced lines pair up by voice ID. The
+  lines between them pair by order and content.
+- **Checksums:** the game checks three sums on every script and silently skips any that fail.
+  `dcvm.py` writes all three.
+- **Spacing:** the engine draws spaces and `!` about full width, whatever the font says. The patched
+  fonts turn the unused `` ` `` and `|` into a normal space and `!`, and the English uses those.
+- **Menus:** the labels are pictures. `menus.py` wipes the Japanese, paints the English, and refuses
+  to build if a label doesn't fit.
 
 | Tool | Does |
 |---|---|
@@ -59,22 +112,6 @@ still Japanese; the dialogue tells you what the phone screens say.
 | `tools/inject.py` | Builds the English `script` archive. |
 | `tools/menus.py` | Builds the English `other`, `rodata`, `ecg` and `kcg` archives (needs numpy and Pillow, and Windows' Noto JP and Segoe Print fonts). |
 
-```sh
-python -I tools/nsp.py ls    <game.nsp> <keys dir>
-python -I tools/nsp.py romfs <game.nsp> <keys dir> <program.nca> <out dir> [path prefix]
-python -I tools/dat.py x     system.dat <out dir> scripts/
-python tests/test_dat.py system.dat
-
-# vita/: the .map and .rom of script, rodata, other, ecg and kcg, from the game's map/ and rom/ folders
-python -I tools/inject.py <switch scripts/en> vita/script.map vita/script.rom <out dir>
-python -X utf8 tools/menus.py vita vita <out dir>
-python -I tests/test_dcvm.py vita
-python tests/test_pack.py vita vita
-```
-
-Copy the new archives over the game's `map/` and `rom/` files. `inject.py` also writes
-`todo.tsv`, which lists any line still left in Japanese.
-
 ## Credits
 
 - **DarkKowalski:** [aokana](https://github.com/DarkKowalski/aokana), the PC `.dat` cipher
@@ -84,5 +121,4 @@ Copy the new archives over the game's `map/` and `rom/` files. `inject.py` also 
   PFS0 and RomFS formats `nsp.py` follows
 
 *Aokana* is © sprite. This is an unofficial fan project; please support the official releases.
-
-This repo holds tools and notes only, never game data.
+This repo has no game files, only tools, translation text and a few screenshots.
