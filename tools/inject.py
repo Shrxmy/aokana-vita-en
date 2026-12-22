@@ -71,8 +71,7 @@ def name_for(s, table):
 
 def main(en_dir, mapf, romf, out):
     out = Path(out); out.mkdir(exist_ok=True)
-    rmap, rrom = Path(mapf).with_name('rodata.map'), Path(romf).with_name('rodata.rom')
-    font.DATA = rmap.parent  # measure with the fonts we're about to patch
+    font.DATA = Path(mapf).parent  # measure with this rodata's fonts
     sw = align.switch_lines(en_dir)
     files = dict(align.vita_files(mapf, romf))
     where = align.voice_index(sw); names = align.speakers(sw, files, where)
@@ -123,10 +122,6 @@ def main(en_dir, mapf, romf, out):
         if hits: changed[k] = vm.build()
     m, r = dcfs.repack(mapf, romf, changed)
     (out / 'script.map').write_bytes(m); (out / 'script.rom').write_bytes(r)
-    with open(rrom, 'rb') as f:
-        fonts = {k: font.patch(dcfs.read(f, b)[0]) for d, k, h, b, _ in dcfs.index(rmap) if d == 'font'}
-    m, r = dcfs.repack(rmap, rrom, fonts)
-    (out / 'rodata.map').write_bytes(m); (out / 'rodata.rom').write_bytes(r)
     with open(out / 'todo.tsv', 'w', encoding='utf-8') as f:
         f.write('file\tindex\twhy\tjapanese\tenglish\n')
         for row in todo: f.write('\t'.join(str(x).replace('\n', '\\n') for x in row) + '\n')

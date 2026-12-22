@@ -1,0 +1,139 @@
+japanese	english	system
+蒼の彼方のフォーリズム\nの体験版のセーブデータが見つかりました。\nロードしますか？	Save data from the Aokana trial version was found.\nLoad it?	system
+蒼の彼方のフォーリズム\nのセーブデータがありません。\n新規作成しますか？	There is no save data for Aokana.\nCreate it?	system
+蒼の彼方のフォーリズム\nのセーブデータがありません。\n再チェックしますか？	There is no save data for Aokana.\nCheck again?	system
+セーブデータをチェックしています。	Checking save data.	system
+セーブ中です。\n電源を切ったり、アプリケーションを\n終了したりしないでください。	Saving.\nDo not turn off the power or close the application.	system
+ロード中です。	Loading.	system
+しばらくお待ち下さい。	Please wait.	system
+セーブに失敗しました。	Saving failed.	system
+ロードに失敗しました。	Loading failed.	system
+セーブを終了してよろしいですか？	Stop saving?	system
+ロードを終了してよろしいですか？	Stop loading?	system
+メモリーカードがありません。\n再チェックしますか？	No memory card found.\nCheck again?	system
+セーブできませんでした。\nメモリーカードの空き容量が不足しています。\nアプリケーションの進み具合をセーブするには、\n<requiredSizeKiB>KB以上の空き容量を用意する必要があります。\n空き容量を用意するには、PSボタンを押してこのアプリケーションを一時停止し、\n他のアプリケーションやコンテンツを削除してください。	Could not save.\nThere is not enough free space on the memory card.\nThe save needs at least <requiredSizeKiB> KB of free space.\nPress the PS button to pause the game, then delete\nother applications or content to make room.	system
+メモリーカードの空き容量が不足しています。\nこのまま開始しますか？\nアプリケーションの進み具合をセーブするには、\n<requiredSizeKiB>KB以上の空き容量を用意する必要があります。\n空き容量を用意するには、PSボタンを押してこのアプリケーションを一時停止し、\n他のアプリケーションやコンテンツを削除してください。	There is not enough free space on the memory card.\nStart anyway?\nThe save needs at least <requiredSizeKiB> KB of free space.\nPress the PS button to pause the game, then delete\nother applications or content to make room.	system
+メモリーカードがありません。\nこのまま開始しますか？	No memory card found.\nStart anyway?	system
+セーブデータを上書きしますか？	Overwrite this save data?
+セーブデータをロードしますか？	Load this save data?
+ここにセーブしますか？	Save here?	system
+セーブデータが破損しているためロード出来ません。\n再チェックしますか？	The save data is corrupted and cannot be loaded.\nCheck again?	system
+セーブデータが破損しています。\n削除しますか？	The save data is corrupted.\nDelete it?	system
+ロードが終了しました。	Loading complete.	system
+セーブが終了しました。	Saving complete.	system
+システムデータを上書きしますか？	Overwrite the system data?	system
+システムデータをロードしますか？	Load the system data?	system
+システムデータをロード中です。	Loading system data.	system
+ボイスを保存しますか？	Save this voice?
+ボイスを上書きしますか？	Overwrite this voice?
+ボイスを削除しますか？	Delete this voice?
+明日香	Asuka
+みさき	Misaki
+真白	Mashiro
+莉佳	Rika
+その他	Other
+【選択肢】	[Choice]
+女の子	Girl
+クロックモードを終了しますか？	Leave clock mode?
+ロードしますか？	Load this?
+文字の、サンプル。です	Sample text, like this.
+テキスト1の設定を行います。	Text settings, page 1.
+テキスト２の設定を行います。	Text settings, page 2.
+サウンドの設定を行います。	Sound settings.
+ボイスの設定を行います。	Voice settings.
+色調補正を行います。	Color settings.
+その他の設定を行います。	Other settings.
+画面の設定を初期化しますか？	Reset the screen settings?
+テキスト1の設定を初期化しますか？	Reset the Text 1 settings?
+テキスト２の設定を初期化しますか？	Reset the Text 2 settings?
+サウンドの設定を初期化しますか？	Reset the sound settings?
+色調補正を初期化しますか？	Reset the color settings?
+ボイスの設定を初期化しますか？	Reset the voice settings?
+その他の設定を初期化しますか？	Reset the other settings?
+セーブの設定を初期化しますか？	Reset the save settings?
+文字の表示速度を設定します。	How fast text appears.
+オートモードの速度を設定します。	How fast Auto Mode advances.
+スキップモードの速度を設定します。	How fast Skip Mode advances.
+ウィンドウの透明度を設定します。	How solid the text window is.
+BGMの音量を設定します。	Music volume.
+ボイス再生時にBGMの音量を下げる機能です。	Lowers the music during voices.
+効果音の音量を設定します。	Sound effect volume.
+ボイスの音量を設定します。	Voice volume.
+システムSEの音量を設定します。	Menu sound volume.
+文字の影を有効にします。	Adds a shadow to text.
+文字の影を無効にします。	No shadow on text.
+文字の縁を有効にします。	Adds an outline to text.
+文字の縁を無効にします。	No outline on text.
+句読点でのウェイトを有効にします。	Pauses at punctuation.
+句読点でのウェイトを無効にします。	No pause at punctuation.
+テキストのフォントを変更します。	Changes the text font.
+テキスト表示をアドベンチャータイプにします。	Shows text in a window.
+テキスト表示をノベルタイプにします。	Shows text across the screen.
+全ての文章をスキップします。	Skips all text.
+既読文章をスキップします。	Skips only text you've read.
+既読文章の色変更を有効にします。	Colors text you've read.
+既読文章の色変更を無効にします。	Doesn't color read text.
+既読選択肢の色変更を有効にします。	Colors choices you've picked.
+既読選択肢の色変更を無効にします。	Doesn't color picked choices.
+既読スキップ終了時のSE再生を有効にします。	Plays a sound when skipping ends.
+既読スキップ終了時のSE再生を無効にします。	No sound when skipping ends.
+選択肢出現時のSE再生を有効にします。	Plays a sound at choices.
+選択肢出現時のSE再生を無効にします。	No sound at choices.
+選択後にスキップを停止します。	Stops skipping after a choice.
+選択後にスキップを継続します。	Keeps skipping after a choice.
+既読スキップ終了時にオートモードを停止します。	Auto Mode stops after skipping.
+既読スキップ終了時にオートモードを開始します。	Auto Mode starts after skipping.
+既読スキップ終了時にオートモードを継続します。	Auto Mode stays as it was.
+テキスト送り時にボイスを継続します。	Voices play on as text advances.
+テキスト送り時にボイスを停止します。	Voices stop when text advances.
+オートモード中にボイスを再生しません。	No voices in Auto Mode.
+オートモード中にボイスを再生します。	Plays voices in Auto Mode.
+オートモード中にボイスの再生が終了したら次へ進みます。	Waits for each voice to finish.
+キャラごとのボイス再生の有効・無効を設定します。	Turns each character's voice on or off.
+システムボイス音量を設定します。	System voice volume.
+セーブポイントでのオートクイックセーブを無効にします。	No quick save at save points.
+セーブポイントでのオートクイックセーブを有効にします。	Quick saves at save points.
+選択肢でのオートクイックセーブを無効にします。	No quick save at choices.
+選択肢でのオートクイックセーブを有効にします。	Quick saves at choices.
+インストールデータの読み込みを無効にします。	Doesn't use installed data.
+インストールデータの読み込みを有効にします。	Uses installed data.
+システムセーブ時にクイックセーブデータを保存します。	Keeps quick saves in system saves.
+システムセーブ時にクイックセーブデータを保存しません。	Leaves quick saves out.
+一部の漢字のルビを表示します。	Shows readings over some kanji.
+一部の漢字のルビを表示しません。	Hides readings over kanji.
+背面タッチパッドを使用します。	Uses the rear touchpad.
+背面タッチパッドを使用しません。	Doesn't use the rear touchpad.
+スクリーン長押しでのスキップ動作を有効にします。	Holding the screen skips.
+スクリーン長押しでのスキップ動作を無効にします。	Holding the screen does nothing.
+「？？？？？」のボイス音量を設定します。	Voice volume: ?????
+明るさのR成分を変更します。	Brightness: red.
+明るさのG成分を変更します。	Brightness: green.
+明るさのB成分を変更します。	Brightness: blue.
+ガンマ値のR成分を変更します。	Gamma: red.
+ガンマ値のG成分を変更します。	Gamma: green.
+ガンマ値のB成分を変更します。	Gamma: blue.
+色調補正を行いません。	No color correction.
+液晶用の色調補正を行います。	Color correction for LCD screens.
+カスタム設定の色調補正を行います。	Your own color correction.
+システムボイスを「ランダム」にします。	Random system voice.
+「倉科明日香」のボイス音量を設定します。	Voice volume: Asuka Kurashina
+「鳶沢みさき」のボイス音量を設定します。	Voice volume: Misaki Tobisawa
+「有坂真白」のボイス音量を設定します。	Voice volume: Mashiro Arisaka
+「市ノ瀬莉佳」のボイス音量を設定します。	Voice volume: Rika Ichinose
+「各務葵」のボイス音量を設定します。	Voice volume: Aoi Kagami
+「青柳紫苑」のボイス音量を設定します。	Voice volume: Shion Aoyagi
+「青柳窓果」のボイス音量を設定します。	Voice volume: Madoka Aoyagi
+「白瀬隼人」のボイス音量を設定します。	Voice volume: Hayato Shirase
+「白瀬みなも」のボイス音量を設定します。	Voice volume: Minamo Shirase
+「真藤一成」のボイス音量を設定します。	Voice volume: Kazunari Shindou
+「佐藤院麗子」のボイス音量を設定します。	Voice volume: Reiko Satouin
+「保坂実里」のボイス音量を設定します。	Voice volume: Minori Hosaka
+「有坂牡丹」のボイス音量を設定します。	Voice volume: Botan Arisaka
+「乾沙希」のボイス音量を設定します。	Voice volume: Saki Inui
+「イリーナ・アヴァロン」のボイス音量を設定します。	Voice volume: Irina Avalon
+「我如古繭」のボイス音量を設定します。	Voice volume: Mayu Ganeko
+「虎魚有梨華」のボイス音量を設定します。	Voice volume: Arika Okoze
+「覆面選手」のボイス音量を設定します。	Voice volume: Masked Skywalker
+「黒渕霞」のボイス音量を設定します。	Voice volume: Kasumi Kurobuchi
+「その他」のボイス音量を設定します。	Voice volume: Other
+　\n　\n　\n　\nクイックジャンプしますか？	　\n　\n　\n　\nQuick jump to this point?

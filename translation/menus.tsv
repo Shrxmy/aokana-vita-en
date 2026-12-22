@@ -1,0 +1,456 @@
+picture	box	align	size	weight	colour	english
+# Config
+config/477	40,84,392,118@478	c	20	500	4AB0E2	Text Speed
+config/477	40,144,392,178@478	c	20	500	4AB0E2	Auto Mode Speed
+config/477	40,204,392,238@478	c	20	500	4AB0E2	Window Opacity
+config/477	40,264,392,298@478	c	20	500	4AB0E2	Pause at Punctuation
+config/477	40,324,392,358@478	c	20	500	4AB0E2	Text Shadow
+config/477	40,384,392,418@478	c	20	500	4AB0E2	Text Outline
+config/477	40,444,392,478@478	c	20	500	4AB0E2	Font
+config/474	40,84,392,118@478	c	20	500	4AB0E2	Message Skip
+config/474	40,144,392,178@478	c	20	500	4AB0E2	Read Text Color
+config/474	40,204,392,238@478	c	20	500	4AB0E2	Read Choice Color
+config/474	40,264,392,298@478	c	20	500	4AB0E2	Alarm When Skip Ends
+config/474	40,324,392,358@478	c	20	500	4AB0E2	Alarm at Choices
+config/474	40,384,392,418@478	c	20	500	4AB0E2	Skipping After Choices
+config/474	40,444,392,478@478	c	20	500	4AB0E2	Auto Mode After Skipping
+config/479	40,84,392,118@478	c	20	500	4AB0E2	Voice Volume
+config/479	40,144,392,178@478	c	20	500	4AB0E2	BGM Volume
+config/479	40,204,392,238@478	c	20	500	4AB0E2	BGM Volume During Voices
+config/479	40,264,392,298@478	c	20	500	4AB0E2	SE Volume
+config/479	40,324,392,358@478	c	20	500	4AB0E2	System SE Volume
+config/479	40,384,392,418@478	c	20	500	4AB0E2	Voice on Text Advance
+config/479	40,444,392,478@478	c	20	500	4AB0E2	Voice in Auto Mode
+config/476	40,84,392,118@478	c	20	500	4AB0E2	Quick Save at Save Points
+config/476	40,144,392,178@478	c	20	500	4AB0E2	Quick Save at Choices
+config/476	40,204,392,238@478	c	20	500	4AB0E2	Rear Touchpad
+config/477	388,84,450,118@478	r	20	500	808080	Slow
+config/477	809,84,875,118@478	l	20	500	808080	Fast
+config/477	388,144,450,178@478	r	20	500	808080	Slow
+config/477	809,144,875,178@478	l	20	500	808080	Fast
+config/477	388,204,450,238@478	r	20	500	808080	Clear
+config/477	809,204,875,238@478	l	20	500	808080	Solid
+config/475	60,84,300,122@478	c	24	500	4AB0E2	Brightness
+config/475	60,263,300,301@478	c	24	500	4AB0E2	Gamma
+config/475	40,402,400,426@478	c	14	500	4AB0E2	Adjust until the shades match
+config/475	60,444,392,482@478	c	24	500	4AB0E2	Preset
+config/477	246,30,334,55	c	18	700	4AB0E2	Text 1
+config/477	357,30,445,55	c	18	700	FFFFFF	Text 2
+config/477	469,30,557,55	c	18	700	FFFFFF	Sound
+config/477	581,30,669,55	c	18	700	FFFFFF	Voice
+config/477	694,30,782,55	c	18	700	FFFFFF	Color
+config/477	805,30,893,55	c	18	700	FFFFFF	Other
+config/474	246,30,334,55	c	18	700	FFFFFF	Text 1
+config/474	357,30,445,55	c	18	700	4AB0E2	Text 2
+config/474	469,30,557,55	c	18	700	FFFFFF	Sound
+config/474	581,30,669,55	c	18	700	FFFFFF	Voice
+config/474	694,30,782,55	c	18	700	FFFFFF	Color
+config/474	805,30,893,55	c	18	700	FFFFFF	Other
+config/479	246,30,334,55	c	18	700	FFFFFF	Text 1
+config/479	357,30,445,55	c	18	700	FFFFFF	Text 2
+config/479	469,30,557,55	c	18	700	4AB0E2	Sound
+config/479	581,30,669,55	c	18	700	FFFFFF	Voice
+config/479	694,30,782,55	c	18	700	FFFFFF	Color
+config/479	805,30,893,55	c	18	700	FFFFFF	Other
+config/478	246,30,334,55	c	18	700	FFFFFF	Text 1
+config/478	357,30,445,55	c	18	700	FFFFFF	Text 2
+config/478	469,30,557,55	c	18	700	FFFFFF	Sound
+config/478	581,30,669,55	c	18	700	4AB0E2	Voice
+config/478	694,30,782,55	c	18	700	FFFFFF	Color
+config/478	805,30,893,55	c	18	700	FFFFFF	Other
+config/475	246,30,334,55	c	18	700	FFFFFF	Text 1
+config/475	357,30,445,55	c	18	700	FFFFFF	Text 2
+config/475	469,30,557,55	c	18	700	FFFFFF	Sound
+config/475	581,30,669,55	c	18	700	FFFFFF	Voice
+config/475	694,30,782,55	c	18	700	4AB0E2	Color
+config/475	805,30,893,55	c	18	700	FFFFFF	Other
+config/476	246,30,334,55	c	18	700	FFFFFF	Text 1
+config/476	357,30,445,55	c	18	700	FFFFFF	Text 2
+config/476	469,30,557,55	c	18	700	FFFFFF	Sound
+config/476	581,30,669,55	c	18	700	FFFFFF	Voice
+config/476	694,30,782,55	c	18	700	FFFFFF	Color
+config/476	805,30,893,55	c	18	700	4AB0E2	Other
+config/*	419,514,458,538	l	18	700	3C3C3C	OK
+config/*	531,514,580,538	l	18	700	3C3C3C	Move
+config/*	646,514,738,538	l	18	700	3C3C3C	Page
+config/*	776,515,833,534	c	17	700	3C3C3C	Reset
+config/*	901,499,948,531~3C3C3C	c	19	700	3C3C3C	Back
+# Config options
+ui/103/parts.gp/on_all	22,5,61,27!	l	16	500	808080	All
+ui/103/parts.gp/off_all	22,5,61,27!	l	16	500	808080	All
+ui/103/parts.gp/on_already	22,5,98,27!	l	16	500	808080	Read
+ui/103/parts.gp/off_already	22,5,98,27!	l	16	500	808080	Read
+ui/103/parts.gp/on_continue	22,5,79,27!	l	16	500	808080	Go On
+ui/103/parts.gp/off_continue	22,5,79,27!	l	16	500	808080	Go On
+ui/103/parts.gp/on_keep	22,5,64,27!	l	16	500	808080	Keep
+ui/103/parts.gp/off_keep	22,5,64,27!	l	16	500	808080	Keep
+ui/103/parts.gp/on_mute	22,5,93,27!	l	16	500	808080	Mute
+ui/103/parts.gp/off_mute	22,5,93,27!	l	16	500	808080	Mute
+ui/103/parts.gp/on_next	22,5,114,27!	l	16	500	808080	Finish
+ui/103/parts.gp/off_next	22,5,114,27!	l	16	500	808080	Finish
+ui/103/parts.gp/on_none	22,5,61,27!	l	16	500	808080	No
+ui/103/parts.gp/off_none	22,5,61,27!	l	16	500	808080	No
+ui/103/parts.gp/on_off	22,5,59,27!	l	16	500	808080	Off
+ui/103/parts.gp/off_off	22,5,59,27!	l	16	500	808080	Off
+ui/103/parts.gp/on_on	22,5,60,27!	l	16	500	808080	On
+ui/103/parts.gp/off_on	22,5,60,27!	l	16	500	808080	On
+ui/103/parts.gp/on_play	22,5,76,27!	l	16	500	808080	Play
+ui/103/parts.gp/off_play	22,5,76,27!	l	16	500	808080	Play
+ui/103/parts.gp/on_release	22,5,64,27!	l	16	500	808080	Clear
+ui/103/parts.gp/off_release	22,5,64,27!	l	16	500	808080	Clear
+ui/103/parts.gp/on_start	22,5,64,27!	l	16	500	808080	Start
+ui/103/parts.gp/off_start	22,5,64,27!	l	16	500	808080	Start
+ui/103/parts.gp/on_stop	22,5,64,27!	l	16	500	808080	Stop
+ui/103/parts.gp/off_stop	22,5,64,27!	l	16	500	808080	Stop
+ui/103/parts.gp/font1	15,6,105,25!	c	19	500	808080	Font 1
+ui/103/parts.gp/font2	12,6,108,25!	c	19	500	808080	Font 2
+ui/103/parts.gp/font3	14,8,106,25!	c	19	500	808080	Font 3
+ui/103/parts.gp/color_preset_none	34,8,66,24!	c	16	500	808080	Off
+ui/103/parts.gp/color_preset_custom	16,8,84,24!	c	16	500	808080	Custom
+ui/103/parts.gp/color_preset_2000	32,8,67,25!	c	16	500	808080	LCD
+ui/103/voice_00.pic	6,12,163,38	l	18	500	808080	Asuka Kurashina
+ui/103/voice_01.pic	6,12,163,38	l	18	500	808080	Misaki Tobisawa
+ui/103/voice_02.pic	6,12,163,38	l	18	500	808080	Mashiro Arisaka
+ui/103/voice_03.pic	6,12,163,38	l	18	500	808080	Rika Ichinose
+ui/103/voice_04.pic	6,12,163,38	l	18	500	808080	Aoi Kagami
+ui/103/voice_05.pic	6,12,163,38	l	18	500	808080	Shion Aoyagi
+ui/103/voice_06.pic	6,12,163,38	l	18	500	808080	Madoka Aoyagi
+ui/103/voice_07.pic	6,12,163,38	l	18	500	808080	Hayato Shirase
+ui/103/voice_08.pic	6,12,163,38	l	18	500	808080	Minamo Shirase
+ui/103/voice_09.pic	6,12,163,38	l	18	500	808080	Kazunari Shindou
+ui/103/voice_10.pic	6,12,163,38	l	18	500	808080	Reiko Satouin
+ui/103/voice_11.pic	6,12,163,38	l	18	500	808080	Minori Hosaka
+ui/103/voice_12.pic	6,12,163,38	l	18	500	808080	Botan Arisaka
+ui/103/voice_13.pic	6,12,163,38	l	18	500	808080	Saki Inui
+ui/103/voice_14.pic	6,12,163,38	l	18	500	808080	Irina Avalon
+ui/103/voice_15.pic	6,12,163,38	l	18	500	808080	Mayu Ganeko
+ui/103/voice_16.pic	6,12,163,38	l	18	500	808080	Arika Okoze
+ui/103/voice_17.pic	6,12,163,38	l	18	500	808080	Masked Player
+ui/103/voice_18.pic	6,12,163,38	l	18	500	808080	Kasumi Kurobuchi
+ui/103/voice_19.pic	6,12,163,38	l	18	500	808080	Other
+# Button bars
+ui/10[67]/guide_thumb*.pic	81,26,118,50	l	18	700	3C3C3C	OK
+ui/10[67]/guide_thumb*.pic	240,26,290,50	l	18	700	3C3C3C	Move
+ui/10[67]/guide_thumb*.pic	392,26,522,50	l	18	700	3C3C3C	Character
+ui/10[67]/guide_thumb*.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+ui/10[67]/guide_thumb.pic	596,26,687,50	l	18	700	3C3C3C	Page
+ui/106/guide_char.pic	81,26,118,50	l	18	700	3C3C3C	OK
+ui/106/guide_char.pic	240,26,290,50	l	18	700	3C3C3C	Move
+ui/106/guide_char.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+ui/106/guide_cg.pic	131,26,204,50	l	18	700	3C3C3C	Help
+ui/106/guide_cg.pic	283,26,405,50	l	18	700	3C3C3C	Guide Bar
+ui/106/guide_cg.pic	467,11,514,43~3C3C3C	l	18	700	3C3C3C	Back
+ui/109/guide_*.pic	86,26,222,50	l	18	700	3C3C3C	Quick Jump
+ui/109/guide_*.pic	276,26,316,50	l	18	700	3C3C3C	Play
+ui/109/guide_*.pic	405,26,502,50	l	18	700	3C3C3C	Save Voice
+ui/109/guide_*.pic	564,26,614,50	l	18	700	3C3C3C	Move
+ui/109/guide_*.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+rodata/10/ui/backlog.dat/guide_*.pic	86,26,222,50	l	18	700	3C3C3C	Quick Jump
+rodata/10/ui/backlog.dat/guide_*.pic	276,26,316,50	l	18	700	3C3C3C	Play
+rodata/10/ui/backlog.dat/guide_*.pic	405,26,502,50	l	18	700	3C3C3C	Save Voice
+rodata/10/ui/backlog.dat/guide_*.pic	564,26,614,50	l	18	700	3C3C3C	Move
+rodata/10/ui/backlog.dat/guide_*.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+ui/111/back.pic	81,514,122,538	l	18	700	3C3C3C	Play
+ui/111/back.pic	240,514,290,538	l	18	700	3C3C3C	Move
+ui/111/back.pic	392,514,494,538	l	18	700	3C3C3C	Category
+ui/111/back.pic	901,499,948,531~3C3C3C	l	18	700	3C3C3C	Back
+ui/103/voice_edit_guide.pic	163,18,207,42	l	18	700	3C3C3C	Set
+ui/103/voice_edit_guide.pic	534,7,576,30	l	18	700	3C3C3C	OK
+ui/103/voice_move_guide.pic	51,9,90,33	l	18	700	3C3C3C	Edit
+clock/117/guide_edit.pic	94,26,132,50	l	18	700	3C3C3C	Edit
+clock/117/guide_edit.pic	286,26,336,50	l	18	700	3C3C3C	Move
+clock/117/guide_edit.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+clock/117/guide_set.pic	94,26,132,50	l	18	700	3C3C3C	OK
+clock/117/guide_set.pic	286,26,336,50	l	18	700	3C3C3C	Move
+clock/117/guide_set.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+clock/117/guide_param.pic	97,26,147,50	l	18	700	3C3C3C	Move
+clock/117/guide_param.pic	286,26,352,50	l	18	700	3C3C3C	Change
+clock/117/guide_param.pic	901,11,948,43~3C3C3C	l	18	700	3C3C3C	Back
+rodata/10/ui/bookmark/guide_*load*.pic	90,26,146,50	l	18	700	3C3C3C	Load
+rodata/10/ui/bookmark/guide_save.pic	90,26,146,50	l	18	700	3C3C3C	Save
+rodata/10/ui/bookmark/guide_*.pic	230,26,280,50	l	18	700	3C3C3C	Move
+rodata/10/ui/bookmark/guide_*.pic	363,26,454,50	l	18	700	3C3C3C	Page
+rodata/10/ui/bookmark/guide_*.pic	524,26,614,50	l	18	700	3C3C3C	Lock
+rodata/10/ui/bookmark/guide_*.pic	901,9,948,41~3C3C3C	l	18	700	3C3C3C	Back
+rodata/10/ui/bookmark/guide_qload_?.pic	646,23,726,38	l	12	700	3C3C3C	Save Point
+rodata/10/ui/bookmark/guide_qload_?.pic	646,38,726,51	l	12	700	3C3C3C	Quick Save
+rodata/10/ui/bookmark/guide_qload_?.pic	758,23,838,38	l	12	700	3C3C3C	Choice
+rodata/10/ui/bookmark/guide_qload_?.pic	758,38,838,51	l	12	700	3C3C3C	Quick Save
+rodata/10/ui/voice_collection.dat/back.pic	901,499,948,531~3C3C3C	l	18	700	3C3C3C	Back
+# Quick menu, system menu, voice collection
+rodata/10/ui/qmenu.gp/telop	24,8,236,31!	l	22	400	FFFFFF	Shortcuts
+rodata/10/ui/qmenu.gp/next	40,6,170,31!	c	23	350	FFFFFF	Next
+rodata/10/ui/qmenu.gp/next	41,32,170,57!	c	23	350	FFFFFF	Chapter
+rodata/10/ui/qmenu.gp/title	40,6,170,31!	c	23	350	FFFFFF	Title
+rodata/10/ui/qmenu.gp/title	41,32,170,57!	c	23	350	FFFFFF	Screen
+rodata/10/ui/sysmenu.dat/sysmenu.gp/exit_a	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Title Screen
+rodata/10/ui/sysmenu.dat/sysmenu.gp/next_a	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Next Chapter
+rodata/10/ui/sysmenu.dat/sysmenu.gp/voice_a	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Save Voice
+rodata/10/ui/sysmenu.dat/sysmenu.gp#2/exit_n	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Title Screen
+rodata/10/ui/sysmenu.dat/sysmenu.gp#2/next_n	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Next Chapter
+rodata/10/ui/sysmenu.dat/sysmenu.gp#2/voice_n	26,2,164,28~FFFFFF	c	18	400	FFFFFF	Save Voice
+rodata/10/ui/voice_collection.dat/parts.gp/copy_?	20,3,140,27	c	18	400	FFFFFF	Copy
+rodata/10/ui/voice_collection.dat/parts.gp/delete_?	20,3,140,27	c	18	400	FFFFFF	Delete
+rodata/10/ui/voice_collection.dat/parts.gp/lock_?	20,3,140,27	c	18	400	FFFFFF	Lock
+rodata/10/ui/voice_collection.dat/parts.gp/unlock_?	20,3,140,27	c	18	400	FFFFFF	Unlock
+rodata/10/ui/voice_collection.dat/parts.gp/edit	10,4,70,28	c	20	500	FFFFFF	Edit
+rodata/10/ui/voice_collection.dat/parts.gp/guide_edit	31,6,71,30~3C3C3C	l	17	700	3C3C3C	Edit
+rodata/10/ui/voice_collection.dat/parts.gp/guide_play	30,6,68,30~3C3C3C	l	17	700	3C3C3C	Play
+rodata/10/ui/voice_collection.dat/parts.gp/guide_save	30,6,68,30~3C3C3C	l	16	500	3C3C3C	Save
+rodata/10/ui/voice_collection.dat/parts.gp/guide_move	34,6,71,30	l	17	700	3C3C3C	Nav
+rodata/10/ui/voice_collection.dat/parts.gp/guide_page	43,6,126,30	l	18	700	3C3C3C	Page
+rodata/10/ui/voice_collection.dat/parts.gp/guide_play_all	53,6,129,30	l	18	700	3C3C3C	Play All
+ui/109/voice.gp/19	6,20,58,44~4AB0E2	c	16	500	4AB0E2	Other
+rodata/10/ui/backlog.dat/voice.gp/19	6,20,58,44~4AB0E2	c	16	500	4AB0E2	Other
+# CG, Replay and Movie
+ui/10[67]/tab_0_?.pic	28,56,162,77~FFFFFF	r	16	500	FFFFFF	Asuka Kurashina
+ui/10[67]/tab_1_?.pic	28,56,162,77~FFFFFF	r	16	500	FFFFFF	Misaki Tobisawa
+ui/10[67]/tab_2_?.pic	28,56,162,77~FFFFFF	r	16	500	FFFFFF	Mashiro Arisaka
+ui/10[67]/tab_3_?.pic	28,56,162,77~FFFFFF	r	16	500	FFFFFF	Rika Ichinose
+ui/10[67]/tab_4_?.pic	28,56,162,77~FFFFFF	r	16	500	FFFFFF	Other
+ui/111/ed_a.pic	1,2,174,30!	l	20	500	F98CA8	· Ending
+ui/111/ed_n.pic	1,2,158,30!	l	20	500	4AB0E2	Ending
+ui/111/op_a.pic	1,2,174,30!	l	20	500	F98CA8	· Opening
+ui/111/op_n.pic	1,2,158,30!	l	20	500	4AB0E2	Opening
+ui/111/next_a.pic	1,2,110,30!	l	20	500	F98CA8	· Preview
+ui/111/next_n.pic	1,2,110,30!	l	20	500	4AB0E2	Preview
+ui/106/cgview_man.pic	112,16,296,46	l	20	500	808080	: Reset
+ui/106/cgview_man.pic	545,16,842,46	r	20	500	808080	Double tap: Reset
+ui/106/cgview_man.pic	112,65,296,95	l	20	500	808080	: Scroll
+ui/106/cgview_man.pic	592,65,842,95	r	20	500	808080	Drag: Scroll
+ui/106/cgview_man.pic	112,113,296,143	l	20	500	808080	: Zoom
+ui/106/cgview_man.pic	612,113,842,143	r	20	500	808080	Pinch: Zoom
+ui/106/cgview_man.pic	112,161,296,191	l	20	500	808080	: Next variation
+ui/106/cgview_man.pic	570,161,842,191	r	20	500	808080	Slide: Next variation
+ui/106/cgview_man.pic	112,208,296,238	l	20	500	808080	: Skip 10 variations
+ui/106/cgview_man.pic	531,208,842,238	r	20	500	808080	3 fingers: Skip 10
+ui/106/cgview_man.pic	427,12,520,33	l	15	700	4AB0E2	Screen
+ui/106/cgview_man.pic	427,158,569,179	l	15	700	4AB0E2	Rear Touchpad
+ui/106/cgview_man.pic	875,264,927,291~3C3C3C	l	17	700	3C3C3C	Close
+# Controls
+ui/108/00.pic	34,8,136,34	l	23	400	FFFFFF	Controls
+ui/108/00.pic	106,40,214,58	c	14	400	FFFFFF	Auto Mode
+ui/108/00.pic	106,58,204,76	c	14	400	FFFFFF	On / Off
+ui/108/00.pic	368,18,478,36	c	14	400	FFFFFF	Two-Finger Tap
+ui/108/00.pic	534,22,652,40	c	14	400	FFFFFF	System Menu
+ui/108/00.pic	710,29,818,47	c	14	400	FFFFFF	Backlog
+ui/108/00.pic	764,129,858,147	c	14	400	FFFFFF	Controls
+ui/108/00.pic	110,257,228,275	c	14	400	FFFFFF	Skip Mode
+ui/108/00.pic	110,275,228,293	c	14	400	FFFFFF	On / Off
+ui/108/00.pic	300,303,420,321	c	14	400	FFFFFF	Hold Screen
+ui/108/00.pic	300,321,420,339	c	14	400	FFFFFF	Skip
+ui/108/00.pic	575,302,663,320	c	14	400	FFFFFF	Tap
+ui/108/00.pic	575,321,663,339	c	14	400	FFFFFF	Next Line
+ui/108/00.pic	738,273,916,291	c	14	400	FFFFFF	Hide Text Window
+ui/108/00.pic	134,406,266,424	c	14	400	FFFFFF	Hold Four Points
+ui/108/00.pic	134,424,266,442	c	14	400	FFFFFF	Skip
+ui/108/00.pic	260,497,328,515	c	14	400	FFFFFF	Tap
+ui/108/00.pic	260,515,336,533	c	14	400	FFFFFF	Next Line
+ui/108/00.pic	364,35,478,54~FFFFFF	c	14	400	FFFFFF	Quick Save
+ui/108/00.pic	901,499,948,531~3C3C3C	l	18	700	3C3C3C	Back
+# Clock
+clock/117/ch_name.dat/明日香.pic	0,0,96,32!	c	24	500	808080	Asuka
+clock/117/ch_name.dat/みさき.pic	0,0,96,32!	c	24	500	808080	Misaki
+clock/117/ch_name.dat/真白.pic	0,0,128,32!@ランダム.pic	c	24	500	808080	Mashiro
+clock/117/ch_name.dat/莉佳.pic	0,0,64,32!	c	24	500	808080	Rika
+clock/117/ch_name.dat/ランダム.pic	0,0,128,32!	c	24	500	808080	Random
+clock/117/bgm_name.dat/なし.pic	0,0,64,32!	c	24	500	808080	Off
+clock/117/bgm_name.dat/メドレー.pic	0,0,64,32!	c	24	500	808080	On
+clock/117/bgm_name.dat/ランダム.pic	0,0,64,32!	c	24	500	808080	On
+clock/117/alarm.gp/title	64,26,241,54!	l	22	700	FFFFFF	Alarm Settings
+clock/117/alarm.gp/alarm	0,0,171,28!	r	24	500	4AB0E2	Alarm Time
+clock/117/alarm.gp/bgm	0,0,129,28!	r	24	500	4AB0E2	BGM
+clock/117/alarm.gp/character	0,0,233,28!	r	24	500	4AB0E2	Character
+clock/117/alarm.gp/release	0,0,231,28!	r	24	500	4AB0E2	Turn Off By
+clock/117/alarm.gp/game	0,0,142,28!	c	24	500	808080	Mini Game
+clock/117/alarm.gp/push	0,0,143,27!	c	24	500	808080	Tapping
+clock/117/alarm.gp/release_?	12,2,150,28~FFFFFF	c	18	400	FFFFFF	Alarm Off
+clock/117/alarm.gp/set_?	12,2,150,28~FFFFFF	c	18	400	FFFFFF	Set Alarm
+clock/117/alarm_time.gp/cancel	14,3,146,27	c	18	400	FFFFFF	Cancel
+clock/117/alarm_time.gp/ok	14,3,146,27	c	18	400	FFFFFF	OK
+clock/117/clock.gp/title	62,23,242,58!	l	22	700	FFFFFF	Clock Settings
+clock/117/clock.gp/angle_0	0,0,88,28!	c	24	500	808080	Upright
+clock/117/clock.gp/angle_180	0,0,132,28!	c	24	500	808080	180°
+clock/117/clock.gp/angle_270	0,0,144,28!	c	24	500	808080	Left 90°
+clock/117/clock.gp/angle_90	0,0,144,28!	c	24	500	808080	Right 90°
+clock/117/clock.gp/angle_auto	0,0,115,28!	c	24	500	808080	Auto
+clock/117/clock.gp/bgm	0,0,129,28!	r	24	500	4AB0E2	BGM
+clock/117/clock.gp/character	0,0,233,28!	r	24	500	4AB0E2	Character
+clock/117/clock.gp/chime	0,0,57,28!	r	24	500	4AB0E2	Bell
+clock/117/clock.gp/dim	0,0,58,28!	c	24	500	808080	Dim
+clock/117/clock.gp/disable	0,0,55,26!	c	24	500	808080	Off
+clock/117/clock.gp/enable	0,0,53,27!	c	24	500	808080	On
+clock/117/clock.gp/h12	0,0,156,28!	c	24	500	808080	12-Hour
+clock/117/clock.gp/h24	0,0,158,28!	c	24	500	808080	24-Hour
+clock/117/clock.gp/hour	0,0,273,31!	r	24	500	4AB0E2	Time Format
+clock/117/clock.gp/off	0,0,58,28!	c	24	500	808080	Off
+clock/117/clock.gp/orientation	0,0,176,28!	r	24	500	4AB0E2	Orientation
+clock/117/clock.gp/power	0,0,86,28!	r	24	500	4AB0E2	Power
+clock/117/menu.gp/alarm_?	28,2,164,28~FFFFFF	c	18	400	FFFFFF	Alarm Settings
+clock/117/menu.gp/clock_?	28,2,164,28~FFFFFF	c	18	400	FFFFFF	Clock Settings
+clock/117/menu.gp/exit_?	27,2,164,28~FFFFFF	c	18	400	FFFFFF	Title Screen
+clock/117/game.gp/asu	6,3,218,37	c	25	500	FFFFFF	Asuka Kurashina
+clock/117/game.gp/mis	6,3,218,37	c	25	500	FFFFFF	Misaki Tobisawa
+clock/117/game.gp/mas	6,3,218,37	c	25	500	FFFFFF	Mashiro Arisaka
+clock/117/game.gp/rik	6,3,218,37	c	25	500	FFFFFF	Rika Ichinose
+clock/117/alarm_set.pic	380,78,595,112	c	26	500	4AB0E2	Alarm Time
+clock/117/alarm_set.pic	300,390,420,414	c	18	400	FFFFFF	OK
+clock/117/alarm_set.pic	540,390,660,414	c	18	400	FFFFFF	Cancel
+clock/117/alarm_set.pic	94,514,132,538	l	18	700	3C3C3C	OK
+clock/117/alarm_set.pic	286,514,336,538	l	18	700	3C3C3C	Move
+clock/117/alarm_set.pic	476,514,542,538	l	18	700	3C3C3C	Change
+clock/117/alarm_set.pic	666,514,760,538	l	18	700	3C3C3C	Cancel
+clock/117/label_game.pic	62,2,556,62!	l	26	700	808080/FFFFFF	Tap every one to stop the alarm!
+clock/117/label_push.pic	2,2,558,46!	c	26	700	808080/FFFFFF	Tap the screen to stop the alarm
+# Episode title cards
+ecg/203	300,170,660,222	c	28	s500	FFFFFF	Episode 1
+ecg/203	80,236,880,322	c	42	s600	FFFFFF	Teach Me How to Fly
+ecg/123	300,170,660,222	c	28	s500	FFFFFF	Episode 1
+ecg/123	80,236,880,322	c	42	s600	FFFFFF	Teach Me How to Fly
+ecg/18	300,170,660,222	c	28	s500	FFFFFF	Episode 2
+ecg/18	80,236,880,322	c	42	s600	FFFFFF	The Circus Above the Sky
+ecg/98	300,170,660,222	c	28	s500	FFFFFF	Episode 2
+ecg/98	80,236,880,322	c	42	s600	FFFFFF	The Circus Above the Sky
+ecg/60	300,170,660,222	c	28	s500	FFFFFF	Episode 3
+ecg/60	80,236,880,322	c	42	s600	FFFFFF	Rivals
+ecg/34	300,170,660,222	c	28	s500	FFFFFF	Episode 3
+ecg/34	80,236,880,322	c	42	s600	FFFFFF	Rivals
+ecg/193	300,170,660,222	c	28	s500	FFFFFF	Episode 4
+ecg/193	80,236,880,322	c	42	s600	FFFFFF	I Want to Fight Too
+ecg/112	300,170,660,222	c	28	s500	FFFFFF	Episode 4
+ecg/112	80,236,880,322	c	42	s600	FFFFFF	I Want to Fight Too
+ecg/151	300,170,660,222	c	28	s500	FFFFFF	Episode 5
+ecg/151	80,236,880,322	c	42	s600	FFFFFF	Before the Storm
+ecg/180	300,170,660,222	c	28	s500	FFFFFF	Episode 5
+ecg/180	80,236,880,322	c	42	s600	FFFFFF	Before the Storm
+ecg/52	300,170,660,222	c	28	s500	FFFFFF	Episode 6
+ecg/52	80,236,880,322	c	42	s600	FFFFFF	The Showdown, and Then
+ecg/8	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/8	80,236,880,322	c	42	s600	FFFFFF	A Dream of Flying
+ecg/83	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/83	80,236,880,322	c	42	s600	FFFFFF	A Dream of Flying
+ecg/93	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/93	80,236,880,322	c	42	s600	FFFFFF	Small but Brave
+ecg/9	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/9	80,236,880,322	c	42	s600	FFFFFF	Small but Brave
+ecg/43	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/43	80,236,880,322	c	42	s600	FFFFFF	I'm Quitting FC
+ecg/73	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/73	80,236,880,322	c	42	s600	FFFFFF	I'm Quitting FC
+ecg/155	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/155	80,236,880,322	c	42	s600	FFFFFF	The Honor Student Who Acts Tough
+ecg/177	300,170,660,222	c	28	s500	FFFFFF	Episode 7
+ecg/177	80,236,880,322	c	42	s600	FFFFFF	The Honor Student Who Acts Tough
+ecg/0	300,170,660,222	c	28	s500	FFFFFF	Final Episode
+ecg/0	80,236,880,322	c	42	s600	FFFFFF	Feelings I Want to Reach You
+ecg/80	300,170,660,222	c	28	s500	FFFFFF	Final Episode
+ecg/80	80,236,880,322	c	42	s600	FFFFFF	Thanks, Senpai
+ecg/187	300,170,660,222	c	28	s500	FFFFFF	Final Episode
+ecg/187	80,236,880,322	c	42	s600	FFFFFF	Beyond the Blue
+ecg/200	300,170,660,222	c	28	s500	FFFFFF	Final Episode
+ecg/200	80,236,880,322	c	42	s600	FFFFFF	What Never Changes
+ecg/122	80,236,880,322	c	42	s600	FFFFFF	Beyond the Horizon
+kcg/5	80,225,880,281	c	28	s400	E0E0E0	———  So I turned my back on the sky.
+# Weekday cards
+ecg/91	130,112,880,226	c	64	hand	4CA7D4	Monday
+ecg/105	130,112,880,226	c	64	hand	4CA7D4	The next day, Friday
+ecg/119	130,112,880,226	c	64	hand	4CA7D4	Tuesday
+ecg/131	130,112,880,226	c	64	hand	4CA7D4	Wednesday to Friday
+ecg/159	130,112,880,226	c	64	hand	DE7F8E	Saturday
+# Replay titles
+replay_mode/*/title/replay_07.pic	0,1,128,20	c	14	500	808080	Ep. 6 (Summer)
+replay_mode/*/title/replay_07.pic	0,20,128,39	c	14	500	808080	vs Satouin
+replay_mode/*/title/replay_35.pic	0,1,128,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_35.pic	0,20,128,39	c	14	500	808080	vs Rika (Practice)
+replay_mode/*/title/replay_36.pic	0,1,144,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_36.pic	0,20,144,39	c	14	500	808080	vs Misaki (Practice)
+replay_mode/*/title/replay_38.pic	0,1,144,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_38.pic	0,20,144,39	c	14	500	808080	vs Misaki (Final)
+replay_mode/*/title/replay_05.pic	0,1,144,20	c	14	500	808080	Episode 3
+replay_mode/*/title/replay_05.pic	0,20,144,39	c	14	500	808080	Asuka vs Rika
+replay_mode/*/title/replay_08.pic	0,1,128,20	c	14	500	808080	Episode 6
+replay_mode/*/title/replay_08.pic	0,20,128,39	c	14	500	808080	Misaki vs Rika
+replay_mode/*/title/replay_39.pic	0,1,128,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_39.pic	0,20,128,39	c	14	500	808080	Backward Flying
+replay_mode/*/title/replay_41.pic	0,1,112,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_41.pic	0,20,112,39	c	14	500	808080	Human Catch 1
+replay_mode/*/title/replay_42.pic	0,1,112,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_42.pic	0,20,112,39	c	14	500	808080	Human Catch 2
+replay_mode/*/title/replay_43.pic	0,1,160,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_43.pic	0,20,160,39	c	14	500	808080	Kurobuchi Training
+replay_mode/*/title/replay_44.pic	0,1,160,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_44.pic	0,20,160,39	c	14	500	808080	vs Asuka (Practice) 1
+replay_mode/*/title/replay_45.pic	0,1,160,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_45.pic	0,20,160,39	c	14	500	808080	vs Asuka (Practice) 2
+replay_mode/*/title/replay_46.pic	0,1,128,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_46.pic	0,20,128,39	c	14	500	808080	vs Arika (Fall)
+replay_mode/*/title/replay_47.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_47.pic	0,20,112,39	c	14	500	808080	vs Kasumi (Fall)
+replay_mode/*/title/replay_01.pic	0,1,160,20	c	14	500	808080	Episode 1
+replay_mode/*/title/replay_01.pic	0,20,160,39	c	14	500	808080	vs Satouin (Casual)
+replay_mode/*/title/replay_10.pic	0,1,128,20	c	14	500	808080	Ep. 6 (Summer)
+replay_mode/*/title/replay_10.pic	0,20,128,39	c	14	500	808080	vs Shindou
+replay_mode/*/title/replay_12.pic	0,1,160,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_12.pic	0,20,160,39	c	14	500	808080	vs Rika (Night Drill)
+replay_mode/*/title/replay_13.pic	0,1,128,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_13.pic	0,20,128,39	c	14	500	808080	vs Inui (Practice)
+replay_mode/*/title/replay_14.pic	0,1,224,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_14.pic	0,20,224,39	c	14	500	808080	1-on-3: Misaki, Mashiro, Shion
+replay_mode/*/title/replay_15.pic	0,1,160,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_15.pic	0,20,160,39	c	14	500	808080	vs Shindou (Practice) 1
+replay_mode/*/title/replay_16.pic	0,1,160,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_16.pic	0,20,160,39	c	14	500	808080	vs Shindou (Practice) 2
+replay_mode/*/title/replay_17.pic	0,1,112,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_17.pic	0,20,112,39	c	14	500	808080	Kairyou Recon
+replay_mode/*/title/replay_18.pic	0,1,112,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_18.pic	0,20,112,39	c	14	500	808080	vs Masaya
+replay_mode/*/title/replay_19.pic	0,1,128,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_19.pic	0,20,128,39	c	14	500	808080	vs Aoi (Practice)
+replay_mode/*/title/replay_21.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_21.pic	0,20,112,39	c	14	500	808080	vs Mayu (Fall)
+replay_mode/*/title/replay_22.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_22.pic	0,20,112,39	c	14	500	808080	vs Inui (Fall)
+replay_mode/*/title/replay_23.pic	0,1,160,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_23.pic	0,20,160,39	c	14	500	808080	vs Satouin (Practice)
+replay_mode/*/title/replay_40.pic	0,1,144,20	c	14	500	808080	Episode 7
+replay_mode/*/title/replay_40.pic	0,20,144,39	c	14	500	808080	vs Kasumi (Practice)
+replay_mode/*/title/replay_02.pic	0,1,144,20	c	14	500	808080	Episode 2
+replay_mode/*/title/replay_02.pic	0,20,144,39	c	14	500	808080	vs Shion (Mock)
+replay_mode/*/title/replay_04.pic	0,1,144,20	c	14	500	808080	Ep. 3 (Practice)
+replay_mode/*/title/replay_04.pic	0,20,144,39	c	14	500	808080	vs Shindou
+replay_mode/*/title/replay_09.pic	0,1,128,20	c	14	500	808080	Ep. 6 (Summer)
+replay_mode/*/title/replay_09.pic	0,20,128,39	c	14	500	808080	vs Shindou
+replay_mode/*/title/replay_20.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_20.pic	0,20,112,39	c	14	500	808080	vs Mayu (Fall)
+replay_mode/*/title/replay_24.pic	0,1,144,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_24.pic	0,20,144,39	c	14	500	808080	Shitou-kun Sim
+replay_mode/*/title/replay_25.pic	0,1,144,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_25.pic	0,20,144,39	c	14	500	808080	vs Shion (Practice)
+replay_mode/*/title/replay_26.pic	0,1,176,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_26.pic	0,20,176,39	c	14	500	808080	vs Masked (Practice) 1
+replay_mode/*/title/replay_27.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_27.pic	0,20,112,39	c	14	500	808080	Special Training
+replay_mode/*/title/replay_28.pic	0,1,176,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_28.pic	0,20,176,39	c	14	500	808080	vs Masked (Practice) 2
+replay_mode/*/title/replay_29.pic	0,1,128,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_29.pic	0,20,128,39	c	14	500	808080	Inverted Flight
+replay_mode/*/title/replay_30.pic	0,1,176,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_30.pic	0,20,176,39	c	14	500	808080	vs Masked (Practice) 3
+replay_mode/*/title/replay_31.pic	0,1,160,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_31.pic	0,20,160,39	c	14	500	808080	vs Masked (Fall)
+replay_mode/*/title/replay_32.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_32.pic	0,20,112,39	c	14	500	808080	vs Mayu (Fall)
+replay_mode/*/title/replay_33.pic	0,1,112,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_33.pic	0,20,112,39	c	14	500	808080	vs Inui (Fall)
+replay_mode/*/title/replay_34.pic	0,1,144,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_34.pic	0,20,144,39	c	14	500	808080	vs Asuka (Fall)
+replay_mode/*/title/replay_37.pic	0,1,96,20	c	14	500	808080	Final Episode
+replay_mode/*/title/replay_37.pic	0,20,96,39	c	14	500	808080	vs Masaya
+replay_mode/*/title/replay_99.pic	0,1,144,20	c	14	500	808080	Episode 4
+replay_mode/*/title/replay_99.pic	0,20,144,39	c	14	500	808080	Image Training
+replay_mode/*/title/replay_03.pic	0,1,144,20	c	14	500	808080	Episode 3
+replay_mode/*/title/replay_03.pic	0,20,144,39	c	14	500	808080	Camp: Speeder Drill
+replay_mode/*/title/replay_06.pic	0,1,112,20	c	14	500	808080	Episode 6
+replay_mode/*/title/replay_06.pic	0,20,112,39	c	14	500	808080	Shion vs Inui
+replay_mode/*/title/replay_11.pic	0,1,112,20	c	14	500	808080	Episode 6
+replay_mode/*/title/replay_11.pic	0,20,112,39	c	14	500	808080	Shindou vs Inui

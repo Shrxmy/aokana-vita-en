@@ -4,10 +4,11 @@ A fan translation of the Japanese PS Vita release of **Ao no Kanata no Four Rhyt
 (PCSG00700). The plan is to carry the official English script from the Switch release
 onto the Vita, including the Vita-only scenarios, which the Switch English already has.
 
-**Status:** the whole script is in English and plays in Vita3K. Every one of the Vita's
-45,000 lines has English that fits its three-row text box, choices and speaker names
-included. Episode title cards and other text baked into images are still Japanese, and
-the patch hasn't been tried on hardware yet.
+**Status:** the script, menus and title cards are in English. Every one of the Vita's 45,000
+lines has English that fits its three-row text box, choices and speaker names included. The
+script has been played on a real Vita; the menus have only been checked in Vita3K so far. The
+title logo, the clock's date, and signs, phone screens and handwriting inside the artwork are
+still Japanese.
 
 ## How it works
 
@@ -21,6 +22,9 @@ the patch hasn't been tried on hardware yet.
 - The engine draws spaces and `!` about full width, whatever the font says. The patched
   fonts in `rodata.rom` turn the unused `` ` `` and `|` into a normal space and `!`, and the
   English uses those.
+- Menu labels are pictures. `menus.py` wipes each Japanese label and paints the English from
+  `translation/menus.tsv` in its place, and refuses to build if one doesn't fit. Prompts and
+  help lines come from `translation/messages.tsv`.
 
 ## Tools
 
@@ -34,8 +38,9 @@ the patch hasn't been tried on hardware yet.
 | `tools/align.py` | Pairs Vita lines with Switch lines and writes `align.json` for review. |
 | `tools/choices.py` | Finds the choice menus and pairs them with the Switch selects. |
 | `tools/font.py` | Measures English the way the game lays it out, and patches the fonts. |
-| `tools/pack.py` | Reads the PACK archives and decodes the menu pictures and title cards (needs numpy). |
-| `tools/inject.py` | Builds the English `script` and `rodata` archives. |
+| `tools/pack.py` | Reads and rebuilds the PACK archives and the pictures in them (needs numpy). |
+| `tools/inject.py` | Builds the English `script` archive. |
+| `tools/menus.py` | Builds the English `other`, `rodata`, `ecg` and `kcg` archives (needs numpy and Pillow, and Windows' Noto JP and Segoe Print fonts). |
 
 ```sh
 python -I tools/nsp.py ls    <game.nsp> <keys dir>
@@ -43,13 +48,15 @@ python -I tools/nsp.py romfs <game.nsp> <keys dir> <program.nca> <out dir> [path
 python -I tools/dat.py x     system.dat <out dir> scripts/
 python tests/test_dat.py system.dat
 
-# Vita: script.map/rom and rodata.map/rom copied from the game's map/ and rom/ folders
+# vita/: the .map and .rom of script, rodata, other, ecg and kcg, from the game's map/ and rom/ folders
 python -I tools/inject.py <switch scripts/en> vita/script.map vita/script.rom <out dir>
+python -X utf8 tools/menus.py vita vita <out dir>
 python -I tests/test_dcvm.py vita
+python tests/test_pack.py vita vita
 ```
 
-`inject.py` writes `script.*` and `rodata.*` (copy them over the game's `map/` and `rom/`
-files) and `todo.tsv`, which lists any line still left in Japanese.
+Copy the new archives over the game's `map/` and `rom/` files. `inject.py` also writes
+`todo.tsv`, which lists any line still left in Japanese.
 
 ## Credits
 
