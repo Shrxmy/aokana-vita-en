@@ -10,6 +10,23 @@ script has been played on a real Vita; the menus have only been checked in Vita3
 title logo, the clock's date, and signs, phone screens and handwriting inside the artwork are
 still Japanese.
 
+<table>
+  <tr>
+    <td width="50%"><img src="docs/asuka.png" alt="Asuka thanking Masaya, in English"></td>
+    <td width="50%"><img src="docs/choice.png" alt="The first choice menu: Call out to her, Talk to her, Worry about her"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/title-card.png" alt="Title card: Episode 1, Teach Me How to Fly"></td>
+    <td width="50%"><img src="docs/prologue.png" alt="The prologue: Back then, I had no doubts in my mind"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/system-menu.png" alt="The in-game system menu in English"></td>
+    <td width="50%"><img src="docs/config.png" alt="The Config screen in English"></td>
+  </tr>
+</table>
+
+*Screenshots from the patched game running in Vita3K.*
+
 ## How it works
 
 - `inject.py` pairs every Vita line with its Switch line (voice files first, then order and
