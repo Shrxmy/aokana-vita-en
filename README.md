@@ -8,7 +8,7 @@ onto the Vita, including the Vita-only scenarios, which the Switch English alrea
 lines has English that fits its three-row text box, choices and speaker names included. The
 script has been played on a real Vita; the menus have only been checked in Vita3K so far. The
 title logo, the clock's date, and signs, phone screens and handwriting inside the artwork are
-still Japanese.
+still Japanese; the dialogue tells you what the phone screens say.
 
 <table>
   <tr>

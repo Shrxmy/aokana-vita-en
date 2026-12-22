@@ -32,6 +32,7 @@ def build_line(en, jp):
     if en.startswith('='): en, mark = en[1:], None  # hand line that must not get the marks
     opening, closing = ('（', '）') if mark == '（' else ('“', '”')  # a thought, or speech
     if mark and len(en) > 1 and en[0] + en[-1] in ('""', '()'): en = en[1:-1]  # the tag adds them
+    if mark: en = en.replace('"', "'")  # quotes inside speech turn single
     parts, ind = en.split('\\n'), font.width(opening) if mark else 0  # \n: a forced break
     rows = []
     for n, part in enumerate(parts):  # the closing mark rides on the last word: wrap with it, then drop it
