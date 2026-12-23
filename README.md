@@ -3,8 +3,8 @@
 An unofficial English patch for the Japanese PS Vita release of **Ao no Kanata no Four Rhythm**
 (PCSG00700). It brings the official English script from the Switch release to the Vita.
 
-**Work in progress: there's no download yet.** For now you have to build the patch from your own
-copies of the Vita and Switch games.
+**[Download v0.9-beta](https://github.com/Shrxmy/aokana-vita-en/releases/tag/v0.9-beta)**. It's a beta:
+not every route has been played to the end yet, so please report anything odd.
 
 <table>
   <tr>
@@ -28,10 +28,18 @@ copies of the Vita and Switch games.
 | Part | State |
 |---|---|
 | Story, choices and speaker names | In English, and played on a real Vita, but not every route to the end |
-| Menus, prompts and title cards | In English, only tested in Vita3K so far |
+| Menus, prompts and title cards | In English. Shortcuts and Alarm Settings checked on a real Vita, the rest in Vita3K |
 | CG, Replay and Movie pages | In English, not opened in-game yet |
 | Title logo, clock date, signs and handwriting in the artwork | Still Japanese |
 | Phone screens | Still Japanese, but the dialogue covers what they say |
+
+## Installing
+
+1. You need the Japanese game (PCSG00700) and the [rePatch](https://github.com/dots-tb/rePatch-reDux0) plugin.
+2. Copy the `rePatch` folder from the zip to `ux0:`. It needs about 190 MB.
+3. Close the game completely if it was running, then start it.
+
+To remove the patch, delete `ux0:rePatch/PCSG00700`.
 
 ## Playing
 
@@ -46,7 +54,7 @@ The game keeps its Japanese button layout: **○ confirms and ✕ goes back.** Y
 
 ## Building
 
-You need Python 3 with numpy and Pillow, and Windows for its Noto JP and Segoe Print fonts.
+Only needed if you want to change the patch. You need Python 3 with numpy and Pillow, and Windows for its Noto JP and Segoe Print fonts.
 
 1. Put the `.map` and `.rom` files of `script`, `rodata`, `other`, `ecg` and `kcg` from the Vita
    game's `map/` and `rom/` folders into one folder, `vita/`.
@@ -63,7 +71,7 @@ You need Python 3 with numpy and Pillow, and Windows for its Noto JP and Segoe P
    python -X utf8 tools/inject.py <switch dir>/scripts/en vita/script.map vita/script.rom build
    python -X utf8 tools/menus.py vita vita build
    ```
-4. With the [rePatch](https://github.com/dots-tb/rePatch-reDux0) plugin installed, copy the new
+4. With rePatch installed, copy the new
    `.map` files to `ux0:rePatch/PCSG00700/map/` and the `.rom` files to `ux0:rePatch/PCSG00700/rom/`.
 
 `inject.py` also writes `todo.tsv`, which lists any line still in Japanese.
@@ -121,4 +129,5 @@ The text lives in `translation/`. Rebuild after editing.
   PFS0 and RomFS formats `nsp.py` follows
 
 *Aokana* is © sprite. This is an unofficial fan project; please support the official releases.
-This repo has no game files, only tools, translation text and a few screenshots.
+The source here is only tools, translation text and a few screenshots; the release zip holds the
+patched game files.
