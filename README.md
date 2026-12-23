@@ -35,8 +35,15 @@ not every route has been played to the end yet, so please report anything odd.
 
 ## Installing
 
+| File | Size | For |
+|---|---|---|
+| `aokana-vita-en-v0.9-beta.zip` | 187 MB | **Most people.** Copy it to the Vita and play. |
+| `xdelta-patcher-aokana-v0.9-beta.zip` | 9 MB | Builds the same files on a Windows PC from your own decrypted game. Run `apply.bat`. |
+
+You only need one of them.
+
 1. You need the Japanese game (PCSG00700) and the [rePatch](https://github.com/dots-tb/rePatch-reDux0) plugin.
-2. Copy the `rePatch` folder from the zip to `ux0:`. It needs about 190 MB.
+2. Copy the `rePatch` folder (from the full zip, or the one `apply.bat` made) to `ux0:`. It needs about 190 MB.
 3. Close the game completely if it was running, then start it.
 
 To remove the patch, delete `ux0:rePatch/PCSG00700`.
@@ -127,7 +134,8 @@ The text lives in `translation/`. Rebuild after editing.
 - **Sprite and the Switch localization team:** the English script this patch carries over
 - **switchbrew.org** and **SciresM's [hactool](https://github.com/SciresM/hactool):** the NCA,
   PFS0 and RomFS formats `nsp.py` follows
+- **Joshua MacDonald:** [xdelta](https://github.com/jmacd/xdelta), used by the small patcher
 
 *Aokana* is © sprite. This is an unofficial fan project; please support the official releases.
-The source here is only tools, translation text and a few screenshots; the release zip holds the
-patched game files.
+The source here is only tools, translation text and a few screenshots; the full release zip
+holds the patched game files.
