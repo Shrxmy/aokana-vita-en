@@ -133,7 +133,8 @@ def check(sw, vm, pairs, names):
             yield why; continue
         v, n, t = sw[pos[0]][pos[1]]
         vita_talk = '<a>(' in vm.text[i]
-        if vita_talk != (n is not None) and not vm.text[i].startswith(EITHER): yield 'kind'
+        if re.search('[ぁ-んァ-ヶ一-龯]', t): yield 'japanese'  # a developer note left in the Switch script
+        elif vita_talk != (n is not None) and not vm.text[i].startswith(EITHER): yield 'kind'
         elif why != 'voice' and name and n and names.get(name) and n not in names[name]: yield 'name'
         else: yield 'ok'
 

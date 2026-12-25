@@ -3,8 +3,8 @@
 An unofficial English patch for the Japanese PS Vita release of **Ao no Kanata no Four Rhythm**
 (PCSG00700). It brings the official English script from the Switch release to the Vita.
 
-**[Download v0.9-beta](https://github.com/Shrxmy/aokana-vita-en/releases/tag/v0.9-beta)**. It's a beta:
-not every route has been played to the end yet, so please report anything odd.
+**[Download v1.0](https://github.com/Shrxmy/aokana-vita-en/releases/tag/v1.0)**. Every route runs to its ending. If you spot anything
+odd, please report it with the screen you were on.
 
 <table>
   <tr>
@@ -27,18 +27,19 @@ not every route has been played to the end yet, so please report anything odd.
 
 | Part | State |
 |---|---|
-| Story, choices and speaker names | In English, and played on a real Vita, but not every route to the end |
+| Story, choices and speaker names | In English. Every route skipped through to its ending in Vita3K, and played on a real Vita, but not to every ending there |
 | Menus, prompts and title cards | In English. Shortcuts and Alarm Settings checked on a real Vita, the rest in Vita3K |
-| CG, Replay and Movie pages | In English, not opened in-game yet |
+| CG, Replay, Movie and Voice pages | In English, all opened in Vita3K |
 | Title logo, clock date, signs and handwriting in the artwork | Still Japanese |
+| Videos and trophies | Still Japanese: credits, the episode titles at the end of the previews, trophy names |
 | Phone screens | Still Japanese, but the dialogue covers what they say |
 
 ## Installing
 
 | File | Size | For |
 |---|---|---|
-| `aokana-vita-en-v0.9-beta.zip` | 187 MB | **Most people.** Copy it to the Vita and play. |
-| `xdelta-patcher-aokana-v0.9-beta.zip` | 9 MB | Builds the same files on a Windows PC from your own decrypted game. Run `apply.bat`. |
+| `aokana-vita-en-v1.0.zip` | 187 MB | **Most people.** Copy it to the Vita and play. |
+| `xdelta-patcher-aokana-v1.0.zip` | 9 MB | Builds the same files on a Windows PC from your own decrypted game. Run `apply.bat`. |
 
 You only need one of them.
 
