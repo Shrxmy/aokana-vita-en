@@ -98,6 +98,8 @@ python tests/test_pack.py vita vita
 
 ## What was translated
 
+This is not a bulk machine translation: the story is the published English script, matched to the Vita line by line.
+
 Of 45,104 story lines, 44,270 are the Switch script. The rest were translated from the Japanese,
 shortened to fit the text box, or fixed. Every one is listed in **[docs/translations.md](docs/translations.md)** (spoilers).
 
