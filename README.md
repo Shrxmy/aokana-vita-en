@@ -96,6 +96,11 @@ python tests/test_dcvm.py vita
 python tests/test_pack.py vita vita
 ```
 
+## What was translated
+
+Of 45,104 story lines, 44,270 are the Switch script. The rest were translated from the Japanese,
+shortened to fit the text box, or fixed. Every one is listed in **[docs/translations.md](docs/translations.md)** (spoilers).
+
 ## Fixing a translation
 
 The text lives in `translation/`. Rebuild after editing.
