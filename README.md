@@ -8,16 +8,20 @@ odd, please report it with the screen you were on.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/asuka.png" alt="Asuka thanking Masaya, in English"></td>
+    <td width="50%"><img src="docs/main-menu.png" alt="The Extra menu in English: CG, Replay, Movie, Voice, Clock"></td>
+    <td width="50%"><img src="docs/team.png" alt="Asuka, Misaki and Mashiro before a match, in English"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/misaki.png" alt="Misaki flying: Misaki, do you wanna win?"></td>
     <td width="50%"><img src="docs/choice.png" alt="The first choice menu: Call out to her, Talk to her, Worry about her"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/title-card.png" alt="Title card: Episode 1, Teach Me How to Fly"></td>
-    <td width="50%"><img src="docs/prologue.png" alt="The prologue: Back then, I had no doubts in my mind"></td>
+    <td width="50%"><img src="docs/mashiro.png" alt="Mashiro at the tournament: How romantic!"></td>
+    <td width="50%"><img src="docs/rika.png" alt="Rika smiling in the club bus"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/system-menu.png" alt="The in-game system menu in English"></td>
-    <td width="50%"><img src="docs/config.png" alt="The Config screen in English"></td>
+    <td width="50%"><img src="docs/title-card.png" alt="Title card: Episode 1, Teach Me How to Fly"></td>
+    <td width="50%"><img src="docs/replay.png" alt="The Replay page with English match names"></td>
   </tr>
 </table>
 
